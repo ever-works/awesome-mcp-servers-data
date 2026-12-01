@@ -1,0 +1,14 @@
+name: Widejoin
+description: Widejoin is a WordPress MCP server. Claude Code, Cursor, ChatGPT or
+  another MCP client connects to https://widejoin.com/mcp, or straight to the
+  Widejo
+source_url: https://widejoin.com
+category:
+  - content-management-mcp-servers
+tags: []
+collections: []
+featured: false
+updated_at: 2026-12-01 06:09
+status: pending
+submitted_by: 1d29341f-ebb0-45ee-8c71-60aef6443f81
+submitted_at: 2026-12-01 06:09
