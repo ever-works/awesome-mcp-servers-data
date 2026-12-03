@@ -1,0 +1,17 @@
+name: Desearch MCP Server
+description: Official MCP server for Desearch. Gives AI agents AI search, X
+  search and web search with source links, plus page extraction, X data tools
+  and public YouTube, Reddit and other platform data. Remote endpoint or local
+  npx package; bring your own Desearch API key. MIT licensed.
+source_url: https://github.com/Desearch-ai/mcp-desearch
+category: web-search-mcp-servers
+tags:
+  - search
+  - web-search
+  - x-twitter
+  - ai-search
+  - remote
+  - hosted
+  - open-source
+featured: false
+updated_at: 2026-12-02 00:00
