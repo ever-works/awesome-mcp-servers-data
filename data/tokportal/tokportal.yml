@@ -1,0 +1,11 @@
+name: TokPortal
+description: Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+source_url: https://github.com/tokportal/tokportal-mcp
+category: social-media
+tags:
+  - social-media
+  - scheduling
+  - analytics
+  - oauth
+featured: false
+updated_at: 2026-12-04 16:02
