@@ -1,0 +1,19 @@
+name: CraftCamp Apify Web Intelligence MCP Servers
+description: Five hosted Streamable HTTP MCP servers on Apify (16 read-only
+  tools) plus a zero-dependency Node.js stdio bridge covering multi-ATS career
+  jobs, domain contact and DNS email hygiene enrichment, Shopify store and app
+  intelligence, technical SEO and llms.txt AI audits, and Apple App Store /
+  Google Play research. Connects with Apify OAuth or an API token.
+source_url: https://github.com/CraftCamp1/apify-mcp-servers
+category: web-search-mcp-servers
+tags:
+  - web-scraping
+  - content-extraction
+  - search-engine
+  - seo
+  - ecommerce
+  - apify
+  - remote
+  - hosted
+featured: false
+updated_at: 2026-12-05 00:00
