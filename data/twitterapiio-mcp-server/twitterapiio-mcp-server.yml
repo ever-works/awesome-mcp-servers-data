@@ -1,0 +1,14 @@
+name: TwitterAPI.io MCP Server
+description: "Hosted MCP server and REST API for public X (Twitter) data: search
+  tweets, read profiles, followers and timelines."
+source_url: https://twitterapi.io/?ref=ever.works
+category:
+  - data-access-integration-mcp-servers
+tags:
+  - web-scraping
+collections: []
+featured: false
+updated_at: 2026-12-05 08:37
+status: pending
+submitted_by: 8f788fbe-39ba-4199-b016-2affe5bf1652
+submitted_at: 2026-12-05 08:37
