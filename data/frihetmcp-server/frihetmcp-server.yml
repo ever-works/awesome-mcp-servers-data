@@ -1,7 +1,7 @@
 name: "@frihet/mcp-server"
 description: AI-native business management — invoices, expenses, clients,
   products, and quotes. 31 tools for Claude, Cursor, Windsurf, and Cline.
-source_url: https://github.com/frihet/mcp-server
+source_url: https://github.com/Frihet-io/frihet-mcp
 category: Business & Commerce MCP Servers
 tags:
   - business
