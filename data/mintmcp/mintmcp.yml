@@ -1,9 +1,9 @@
-name: MintMCP
+name: Mintive (formerly MintMCP)
 description: MCP security solution that centralizes connections through a
   gateway, enables logging for auditing, blocks malicious prompts, and restricts
   sensitive file access. Supports easy deployment of managed and remote MCP
   servers.
-source_url: https://mintmcp.com
+source_url: https://mintive.com
 category: Security
 tags:
   - mcp-gateway
@@ -13,7 +13,7 @@ featured: false
 markdown: |-
   ## Overview
 
-  MintMCP centralizes MCP connections and provides essential security features.
+  Mintive (formerly MintMCP) centralizes MCP connections and provides essential security features.
 
   ## Key Features
 
