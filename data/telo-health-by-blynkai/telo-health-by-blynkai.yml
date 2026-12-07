@@ -18,4 +18,4 @@ markdown: |-
   - Endpoint: https://api.incubator.blynkai.app/v1/health/mcp
   - Authorization: OAuth using a pairing code generated in Telo. Users can revoke access in the app.
   - [Connection guide and supported data](https://telo.blynkai.app/apple-health-mcp/)
-updated_at: "2026-12-02"
+updated_at: 2026-12-02 00:00
