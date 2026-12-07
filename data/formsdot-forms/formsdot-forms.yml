@@ -1,0 +1,17 @@
+name: forms. (formsdot)
+description: Hosted MCP server that fills official U.S. government forms (IRS,
+  USCIS, U.S. Department of State) from a short conversation and returns a
+  private review link for the filled PDF. Streamable HTTP, no authentication;
+  the hosted service is proprietary.
+source_url: https://github.com/benjammartin/formsdot-mcp
+category: business-commerce-mcp-servers
+tags:
+  - forms
+  - pdf
+  - tax
+  - irs
+  - government
+  - remote
+  - hosted
+featured: false
+updated_at: 2026-11-29 00:00
