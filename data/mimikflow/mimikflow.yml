@@ -1,0 +1,20 @@
+name: MimikFlow
+description: MimikFlow is an AI SDR that finds hot leads and works them across
+  LinkedIn, email and WhatsApp. Official hosted MCP server for working those
+  leads from an assistant (buying signals, multichannel follow-up, who to call
+  first, replies to approve, booked meetings). Streamable HTTP with OAuth 2.1
+  and PKCE; the hosted service is proprietary.
+source_url: https://mimikflow.com/features/mcp
+category: business-commerce-mcp-servers
+tags:
+  - sales
+  - sales-automation
+  - customer-outreach
+  - crm
+  - email
+  - whatsapp
+  - oauth
+  - remote
+  - hosted
+featured: false
+updated_at: 2026-12-04 00:00
