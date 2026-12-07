@@ -1,0 +1,18 @@
+name: PinnFeed
+description: Hosted MCP server for Pinnacle sports odds, prematch and live.
+  Returns decimal and American prices with the no-vig fair price and margin on
+  every outcome, event search, recent price drops and closing odds. 8 read-only
+  tools. Streamable HTTP with a PinnFeed API key; free plan with data 30
+  seconds late.
+source_url: https://github.com/pinnfeed/pinnfeed-mcp
+category: sports-entertainment
+tags:
+  - sports
+  - betting
+  - sports-data
+  - real-time
+  - remote
+  - hosted
+  - api
+featured: false
+updated_at: 2026-12-04 00:00
