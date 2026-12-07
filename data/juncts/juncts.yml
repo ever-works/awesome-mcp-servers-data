@@ -1,0 +1,17 @@
+name: Juncts
+description: Juncts is one inbox for LinkedIn, WhatsApp, Instagram, X and Telegram
+  DMs. Its hosted MCP server lets an assistant read, search, label, draft and
+  send messages at an access level the user sets. Streamable HTTP with OAuth and
+  PKCE; the hosted service is proprietary.
+source_url: https://juncts.com/mcp?utm_source=ever-works&utm_medium=directory&utm_campaign=mcp-dirs
+category: messaging-mcp-servers
+tags:
+  - messaging
+  - linkedin
+  - whatsapp
+  - telegram
+  - oauth
+  - remote
+  - hosted
+featured: false
+updated_at: 2026-12-02 00:00
