@@ -1,0 +1,13 @@
+name: Improvado MCP
+description: Query advertising, web analytics, and CRM data connected to an Improvado
+  workspace. This hosted Streamable HTTP server uses OAuth and requires an Improvado account.
+source_url: https://improvado.io/docs-section-topic/improvado-mcp
+category: marketing-sales-mcp-servers
+tags:
+  - marketing
+  - analytics
+  - oauth
+  - remote
+  - hosted
+featured: false
+updated_at: 2026-12-07 00:00
