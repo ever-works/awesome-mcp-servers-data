@@ -1,0 +1,18 @@
+name: PostDovo
+description: Hosted MCP server for the PostDovo social media scheduler. An
+  assistant drafts, schedules and publishes posts (images, carousels, video) on
+  the social accounts you connected; publishing shows a preview and waits for
+  your confirmation. Streamable HTTP with OAuth 2.1; the hosted service is
+  proprietary.
+source_url: https://postdovo.com/agents/
+category:
+  - social-media
+tags:
+  - social-media
+  - scheduling
+  - publishing
+  - remote
+  - hosted
+  - oauth
+featured: false
+updated_at: 2026-12-07 00:00
