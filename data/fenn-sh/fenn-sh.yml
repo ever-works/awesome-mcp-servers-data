@@ -1,0 +1,19 @@
+name: Fenn.sh
+description: Official hosted MCP server for Fenn.sh, an AI-search (AEO/GEO)
+  visibility tool for local and service businesses. MCP clients can pull a
+  site's AI-search readiness issues, the suggested fixes and a ready-to-paste
+  fix prompt per issue; anything that would change a site is only queued for a
+  person to approve. Remote HTTP endpoint with API-key auth; proprietary service.
+source_url: https://fenn.sh/mcp
+category: SEO
+tags:
+  - seo
+  - marketing
+  - official
+  - remote
+  - hosted
+  - http
+  - api-key
+featured: false
+brand: Fenn.sh
+updated_at: 2026-12-01 00:00
