@@ -1,0 +1,17 @@
+name: TestingBot
+description: Cloud testing on real browsers and real iOS and Android devices.
+source_url: https://testingbot.com
+category:
+  - testing-debugging-tools
+  - monitoring
+tags:
+  - development
+  - ci-cd
+  - cdp
+  - cloud-services
+collections: []
+featured: false
+updated_at: 2026-12-08 08:14
+status: pending
+submitted_by: 40036468-ae83-4af1-9f1a-fc0cb026e3cf
+submitted_at: 2026-12-08 08:14
