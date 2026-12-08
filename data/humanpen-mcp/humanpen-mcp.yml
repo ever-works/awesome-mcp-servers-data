@@ -1,0 +1,12 @@
+name: HumanPen MCP
+description: Document-level MCP server that rewrites .docx/.pptx in place (including Arabic),
+  preserving formatting, tables, images, citations, and formulas. Supports whole-document
+  rewrite, selected passages, and Turnitin/iThenticate AI-report targeting.
+source_url: https://github.com/humanpen/humanpen-mcp
+category: document-management-mcp-servers
+tags:
+  - document-rewrite
+  - productivity
+  - arabic
+  - office
+updated_at: 2026-12-08 17:48
