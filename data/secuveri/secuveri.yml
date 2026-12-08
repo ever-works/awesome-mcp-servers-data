@@ -1,0 +1,17 @@
+name: secuveri
+description: "Hosted MCP server for identity and age verification: document and
+  selfie/liveness checks, sanctions/PEP screening. EU hosting, free sandbox."
+source_url: https://github.com/secuveri/claude-plugin
+category:
+  - security-compliance-mcp-servers
+tags:
+  - security
+  - access-control
+  - compliance
+  - authentication
+collections: []
+featured: false
+updated_at: 2026-12-08 16:37
+status: pending
+submitted_by: f1544fe0-a1c5-4b81-8306-ea4269be212f
+submitted_at: 2026-12-08 16:37
