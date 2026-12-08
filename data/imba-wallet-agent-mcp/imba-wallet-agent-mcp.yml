@@ -1,0 +1,16 @@
+name: IMBA Wallet Agent MCP
+description: Issue prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs,
+  and 20,000+ digital gift cards via keyless docs or Ed25519-signed spend MCP servers
+  with zero crypto-withdrawal endpoints.
+source_url: https://github.com/IMBAwallet/agent-mcp
+category: business-commerce-mcp-servers
+tags:
+  - payments
+  - commerce
+  - virtual-cards
+  - esim
+  - gift-cards
+  - remote
+  - hosted
+featured: false
+updated_at: 2026-12-08 00:00
