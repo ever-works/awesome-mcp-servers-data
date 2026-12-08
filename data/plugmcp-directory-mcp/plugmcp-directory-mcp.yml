@@ -1,0 +1,14 @@
+name: PlugMCP directory MCP
+description: Remote MCP server that searches the PlugMCP directory of MCP servers
+  and agent skills, compares servers, shows recently added servers, and returns
+  the install config for the client. Works without a key.
+source_url: https://plugmcp.ai/directory-mcp
+category: search-discovery-mcp-servers
+tags:
+  - mcp
+  - directory
+  - search
+  - agent-skills
+  - remote
+featured: false
+updated_at: 2026-12-08 00:00
