@@ -1,0 +1,35 @@
+name: SensAI GSC
+description: SensAI GSC gives AI agents read-only access to Google Search Console via a local MCP server or CLI. List properties, query performance, export CSV, check submitted sitemaps and inspect indexed URLs.
+source_url: https://sensai.io/gsc/
+category: marketing-sales-mcp-servers
+tags:
+  - seo
+  - analytics
+  - google
+  - read-only
+  - stdio
+  - cli
+  - open-source
+featured: false
+markdown: |-
+  # SensAI GSC
+
+  SensAI GSC gives AI agents read-only access to Google Search Console. Use the local stdio MCP server with Claude Code, Codex, Cursor or Claude Desktop, or run the CLI.
+
+  ## Tools
+
+  - `list_properties`
+  - `query_performance`
+  - `export_performance` (writes local CSV files)
+  - `list_sitemaps`
+  - `get_sitemap`
+  - `inspect_url`
+
+  ## Install
+
+  - npm package: `@sensaiio/gsc` (Node.js 18+)
+  - OAuth scope: `webmasters.readonly`
+  - Free and MIT-licensed
+
+  [Product page](https://sensai.io/gsc/) · [Source code](https://github.com/sensai-academy/sensai-gsc)
+updated_at: 2026-12-09 00:00
