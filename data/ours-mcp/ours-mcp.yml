@@ -1,0 +1,14 @@
+name: OursMeme Perpetual DEX MCP
+description: Query real-time Pyth BTC, ETH, and 24/7 Gold perpetual market data, open
+  interest, and funding rates, or run scoped non-custodial perpetual trading workflows
+  on BNB Chain testnet via two hosted Streamable HTTP MCP endpoints.
+source_url: https://github.com/muranwirebaugh-cmyk/ours-mcp
+category: blockchain-crypto-mcp-servers
+tags:
+- blockchain
+- defi
+- trading
+- crypto-data
+- remote
+featured: false
+updated_at: 2026-12-09 00:00
