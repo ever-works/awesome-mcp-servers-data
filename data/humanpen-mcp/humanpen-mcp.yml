@@ -1,0 +1,15 @@
+name: HumanPen MCP
+description: MCP server for HumanPen, a paid service that rewrites AI-generated text in
+  .docx and .pptx files in place, for a whole document or selected passages, keeping
+  formatting, tables, images, citations, and formulas. It also converts citation styles,
+  condenses text to a word budget, and translates between 12 languages.
+source_url: https://github.com/humanpen/humanpen-mcp
+category: document-management-mcp-servers
+tags:
+  - documents
+  - docx
+  - office
+  - writing
+  - translation
+featured: false
+updated_at: 2026-12-08 17:48
