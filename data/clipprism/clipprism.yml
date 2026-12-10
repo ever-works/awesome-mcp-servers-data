@@ -1,0 +1,15 @@
+name: ClipPrism
+description: Find podcast and video clips backed by transcript evidence, edit
+  captions and vertical framing, and export MP4 clips or audiograms.
+source_url: https://www.clipprism.com/
+category:
+  - multimedia
+tags:
+  - media-processing
+  - video-editing
+collections: []
+featured: false
+updated_at: 2026-12-10 17:42
+status: pending
+submitted_by: 37d6fb37-b922-4738-a9c4-9d26883ce4ff
+submitted_at: 2026-12-10 17:42
