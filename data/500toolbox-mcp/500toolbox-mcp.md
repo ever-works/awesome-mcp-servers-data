@@ -14,11 +14,11 @@ Hosted MCP server by Hami Tech with 30 tools for PDF, SEO, developer and utility
 ## Features
 
 - 30 MCP tools for PDF, SEO, developer and everyday utility tasks.
-- API key required.
+- Listing the tools needs no key; running one needs a sign-in or an API key.
 - Free tier of 100 credits a month plus 200 welcome credits.
 - Pay per successful call after the free tier, with no subscription.
 - The MCP set has no calculator tools.
 
 ## Setup
 
-Connect to the hosted endpoint at `https://api.500toolbox.com/api/v1/mcp` with an API key, or use the npm package `@500toolbox/mcp`. Built by Hami Tech.
+Add the hosted endpoint `https://api.500toolbox.com/api/v1/mcp` to a client and sign in, or send an API key; stdio-only clients use the npm package `@500toolbox/mcp`. Built by Hami Tech.
