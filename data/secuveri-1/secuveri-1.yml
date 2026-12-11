@@ -1,0 +1,13 @@
+name: secuveri
+description: Identity, age, NFC passport chip, and C2PA Content Credentials verification API
+source_url: https://secuveri.com
+category:
+  - security-compliance-mcp-servers
+tags:
+  - security
+collections: []
+featured: false
+updated_at: 2026-12-11 20:54
+status: pending
+submitted_by: f1544fe0-a1c5-4b81-8306-ea4269be212f
+submitted_at: 2026-12-11 20:54
