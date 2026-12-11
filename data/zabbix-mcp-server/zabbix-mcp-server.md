@@ -9,7 +9,7 @@ Self-hosted MCP server for the complete Zabbix API (Zabbix 5.0 to 8.0): query an
 - **Source URL:** https://github.com/initMAX/zabbix-mcp-server
 - **License:** AGPL-3.0
 - **Maintainer:** initMAX s.r.o.
-- **Tags:** `zabbix`, `monitoring`, `observability`, `self-hosted`, `oauth`, `python`, `streamable-http`, `pdf-reports`
+- **Tags:** `alerting`, `monitoring`, `observability`, `self-hosted`, `oauth`, `python`, `http`, `reporting`
 
 ## Features
 

@@ -7,14 +7,14 @@ description: >-
 source_url: https://github.com/initMAX/zabbix-mcp-server
 category: monitoring
 tags:
-  - zabbix
+  - alerting
   - monitoring
   - observability
   - self-hosted
   - oauth
   - python
-  - streamable-http
-  - pdf-reports
+  - http
+  - reporting
 featured: false
 markdown: |-
   # Zabbix MCP Server
@@ -28,7 +28,7 @@ markdown: |-
   - **Source URL:** https://github.com/initMAX/zabbix-mcp-server
   - **License:** AGPL-3.0
   - **Maintainer:** initMAX s.r.o.
-  - **Tags:** `zabbix`, `monitoring`, `observability`, `self-hosted`, `oauth`, `python`, `streamable-http`, `pdf-reports`
+  - **Tags:** `alerting`, `monitoring`, `observability`, `self-hosted`, `oauth`, `python`, `http`, `reporting`
 
   ## Features
 
@@ -41,3 +41,4 @@ markdown: |-
 
   Self-hosted: install with `deploy/install.sh` (systemd service) or `docker compose`, put the URL and an API token of your Zabbix into `config.toml`, then connect your client over Streamable HTTP (`/mcp`), SSE or stdio. Installation guide: https://github.com/initMAX/zabbix-mcp-server/blob/main/INSTALL.md
 brand: initMAX
+updated_at: 2026-12-11 09:30
