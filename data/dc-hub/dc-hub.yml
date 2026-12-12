@@ -1,7 +1,7 @@
 name: DC Hub
 description: Live data-center site-selection data for AI agents, including the daily
   Data Center Power Index (DCPI) that scores grid power in 300+ markets.
-source_url: https://github.com/azmartone67/dchub-mcp-server
+source_url: https://gitlab.com/azmartone671/dchub-mcp-server
 category: data-analysis-exploration-mcp-servers
 tags:
   - infrastructure
@@ -18,7 +18,7 @@ markdown: |-
 
   - **Name:** DC Hub
   - **Category:** Data Analysis & Exploration MCP Servers
-  - **Source URL:** https://github.com/azmartone67/dchub-mcp-server
+  - **Source URL:** https://gitlab.com/azmartone671/dchub-mcp-server
   - **MCP Endpoint:** `https://dchub.cloud/mcp`
   - **Tags:** `infrastructure`, `energy`, `geospatial`, `remote`
 
