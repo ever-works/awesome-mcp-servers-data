@@ -1,0 +1,15 @@
+name: SafeToCall
+description: Hosted Streamable HTTP MCP server and x402 HTTP API that checks an EVM
+  contract before an agent sends a transaction to it, with signed no_flags_found,
+  caution or stop answers and a not_checked list.
+source_url: https://safetocall.xyz/llms.txt
+category: security-attestation-mcp-servers
+tags:
+  - security
+  - blockchain
+  - evm
+  - x402
+  - remote
+  - hosted
+featured: false
+updated_at: 2026-12-13 00:00
