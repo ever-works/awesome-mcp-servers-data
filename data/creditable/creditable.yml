@@ -1,0 +1,33 @@
+name: "Creditable"
+description: "Hosted MCP server for finding investor pitch routes and startup credit programs, with an optional founder-approved submission to Creditable."
+source_url: "https://creditable.vc/agents"
+category: "business-commerce-mcp-servers"
+tags:
+  - "startups"
+  - "investment-research"
+  - "hosted"
+  - "no-auth"
+featured: false
+markdown: |-
+  # Creditable
+
+  Hosted MCP server for finding investor pitch routes and startup credit programs, with an optional founder-approved submission to Creditable.
+
+  ## Basic Info
+
+  - **Name:** Creditable
+  - **Category:** Business & Commerce MCP Servers
+  - **Source URL:** https://creditable.vc/agents
+  - **MCP Registry:** `io.github.FlicLabs/creditable`
+  - **Tags:** `startups`, `investment-research`, `hosted`, `no-auth`
+
+  ## Setup
+
+  Connect a Streamable HTTP client to `https://creditable.vc/mcp/discovery` for read-only research. No API key is required.
+
+  ## Features
+
+  - Find pre-seed or seed investors by stage and pitch channel, then check the source and verification date.
+  - Compare public startup credit programs and read the builder program terms.
+  - The separate `https://creditable.vc/mcp` endpoint adds validation and submission. Obtain explicit founder approval before sharing materials. It sends one private application to Creditable only.
+updated_at: "2026-12-13 22:48"
