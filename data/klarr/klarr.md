@@ -9,14 +9,13 @@ Hosted MCP server for independent restaurants: manage bookings, customers, menus
 - **Source URL:** https://www.klarr.net/en
 - **Hosted endpoint (OAuth sign-in, no key):** `https://www.klarr.net/mcp`
 - **MCP Registry:** `net.klarr/klarr`
-- **Tags:** `restaurant`, `bookings`, `small-business`, `oauth`, `hosted`
+- **Tags:** `bookings`, `reviews`, `oauth`, `hosted`
 
 ## Features
 
 - Ask what is booked tonight, accept or decline requests, close a section for the evening.
 - Update the menu (mark a dish unavailable) and opening hours.
 - Draft and post replies to reviews.
-- The AI prepares and carries out most of the work; the restaurant owner stays in control.
 
 ## Setup
 
