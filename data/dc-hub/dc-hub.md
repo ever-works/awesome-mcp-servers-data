@@ -6,7 +6,7 @@ Live data-center site-selection data for AI agents, including the daily Data Cen
 
 - **Name:** DC Hub
 - **Category:** Data Analysis & Exploration MCP Servers
-- **Source URL:** https://github.com/azmartone67/dchub-mcp-server
+- **Source URL:** https://gitlab.com/azmartone671/dchub-mcp-server
 - **MCP Endpoint:** `https://dchub.cloud/mcp`
 - **Tags:** `infrastructure`, `energy`, `geospatial`, `remote`
 
