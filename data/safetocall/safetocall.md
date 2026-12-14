@@ -1,6 +1,6 @@
 # SafeToCall
 
-SafeToCall is a read-only check an AI agent runs before it sends a transaction to an EVM contract on Ethereum (1), Base (8453), Arbitrum One (42161), OP Mainnet (10), Polygon PoS (137) or BNB Smart Chain (56).
+SafeToCall is a read-only check an AI agent runs before it sends a transaction to an EVM contract on Ethereum (1), Base (8453), Arbitrum One (42161), OP Mainnet (10), Polygon PoS (137), BNB Smart Chain (56) or Robinhood Chain (4663).
 
 ## Connection
 
