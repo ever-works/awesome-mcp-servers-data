@@ -17,5 +17,5 @@ Connect a Streamable HTTP client to `https://creditable.vc/mcp/discovery` for re
 ## Features
 
 - Find pre-seed or seed investors by stage and pitch channel, then check the source and verification date.
-- Compare public startup credit programs and read the builder program terms.
+- Compare public startup credit programs and read the terms of Creditable's builder program, a proposed 7% equity partnership.
 - The separate `https://creditable.vc/mcp` endpoint adds validation and submission. Obtain explicit founder approval before sharing materials. It sends one private application to Creditable only.
