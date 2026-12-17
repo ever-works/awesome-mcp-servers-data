@@ -1,0 +1,37 @@
+name: Korean Romanize
+description: "Free hosted MCP server that converts Korean Hangul text (addresses, place names, menus, signage) to the official Revised Romanization of Korean (2000). No API key, no signup."
+source_url: https://korean-romanize.pages.dev
+category: ai-integration-mcp-servers
+tags:
+  - korean
+  - romanization
+  - translation
+  - hosted
+featured: false
+brand: Korean Romanize
+markdown: |-
+  # Korean Romanize
+
+  Free hosted MCP server that converts Korean Hangul text (addresses, place names, menus, signage) to the official Revised Romanization of Korean (2000). No API key, no signup.
+
+  ## Basic Info
+
+  - **Name:** Korean Romanize
+  - **Category:** AI Integration MCP Servers
+  - **Website:** https://korean-romanize.pages.dev
+  - **Hosted endpoint:** `https://korean-romanize.pages.dev/mcp` (Streamable HTTP, no auth)
+
+  ## Features
+
+  - One tool, `romanize`: Hangul in, Revised Romanization out.
+  - Handles addresses, place names, menus and signage, including road-name suffixes (for example `teheran-ro`).
+  - Open endpoint: no key, no account, no rate-limited trial.
+
+  ## Example
+
+  `tools/call romanize {"text": "서울 강남구 테헤란로"}` returns `seoul gangnamgu teheran-ro`.
+
+  ## Setup
+
+  Add `https://korean-romanize.pages.dev/mcp` as a remote (Streamable HTTP) MCP server in Claude, ChatGPT, Cursor or any MCP client that supports remote servers. No sign-in is needed.
+updated_at: "2026-12-17 20:16"
