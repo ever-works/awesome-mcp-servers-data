@@ -10,7 +10,7 @@ Hosted MCP server with technical checks and crop recommendations for professiona
 - **Hosted endpoint (no auth):** `https://mcp.profilfoto-ki.de/mcp`
 - **MCP Registry:** `de.profilfoto-ki/headshot-check`
 - **License:** MIT
-- **Tags:** `image-quality`, `photo`, `headshot`, `no-auth`, `hosted`
+- **Tags:** `image-analysis`, `photos`, `quality-checks`, `no-auth`, `hosted`
 
 ## Features
 

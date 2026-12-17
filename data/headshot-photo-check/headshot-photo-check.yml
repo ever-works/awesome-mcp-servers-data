@@ -4,9 +4,9 @@ description: >-
 source_url: https://github.com/TRW123123/bewerbungsfoto-check-mcp
 category: media-processing-mcp-servers
 tags:
-  - image-quality
-  - photo
-  - headshot
+  - image-analysis
+  - photos
+  - quality-checks
   - no-auth
   - hosted
 featured: false
@@ -23,7 +23,7 @@ markdown: |-
   - **Hosted endpoint (no auth):** `https://mcp.profilfoto-ki.de/mcp`
   - **MCP Registry:** `de.profilfoto-ki/headshot-check`
   - **License:** MIT
-  - **Tags:** `image-quality`, `photo`, `headshot`, `no-auth`, `hosted`
+  - **Tags:** `image-analysis`, `photos`, `quality-checks`, `no-auth`, `hosted`
 
   ## Features
 
