@@ -1,25 +1,25 @@
 name: InStockFetch
-description: "Hosted read-only MCP server for Target US inventory by ZIP code, product search, prices, reviews, and store data. An InStockFetch API key is required."
+description: "Hosted read-only MCP server for Target US inventory by ZIP code, product search, prices, reviews, and store data, from an independent service not affiliated with Target. An InStockFetch API key is required."
 source_url: https://instockfetch.com/target-mcp-server
 category: business-commerce-mcp-servers
 tags:
   - ecommerce
   - inventory
-  - retail
+  - shopping
   - hosted
 featured: false
 brand: InStockFetch
 markdown: |-
   # InStockFetch
 
-  Hosted read-only MCP server for Target US inventory by ZIP code, product search, prices, reviews, and store data. An InStockFetch API key is required.
+  Hosted read-only MCP server for Target US inventory by ZIP code, product search, prices, reviews, and store data, from an independent service not affiliated with Target. An InStockFetch API key is required.
 
   ## Basic Info
 
   - **Name:** InStockFetch
   - **Category:** Business Commerce MCP Servers
   - **Setup guide:** https://instockfetch.com/target-mcp-server
-  - **Repository:** https://github.com/ecom-crawl/instockfetch-mcp
+  - **Repository (connection examples and metadata, MIT; the service itself is hosted):** https://github.com/ecom-crawl/instockfetch-mcp
   - **Hosted endpoint:** `https://instockfetch.com/api/mcp` (Streamable HTTP)
 
   ## Features
@@ -31,3 +31,4 @@ markdown: |-
   ## Setup
 
   Use the hosted endpoint with an InStockFetch API key in the `API-KEY` header. The setup guide includes client examples.
+updated_at: "2026-12-16 01:56"
