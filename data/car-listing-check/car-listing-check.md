@@ -10,7 +10,7 @@ Hosted MCP server that checks vehicle listing content you supply (title, descrip
 - **Hosted endpoint (no auth):** `https://mcp.aicarvideo.com/mcp`
 - **MCP Registry:** `com.aicarvideo/car-listing-check`
 - **License:** MIT
-- **Tags:** `automotive`, `car-listings`, `checklist`, `no-auth`, `hosted`
+- **Tags:** `automotive`, `listings`, `quality-checks`, `no-auth`, `hosted`
 
 ## Features
 

@@ -5,8 +5,8 @@ source_url: https://github.com/TRW123123/car-listing-check-mcp
 category: business-commerce-mcp-servers
 tags:
   - automotive
-  - car-listings
-  - checklist
+  - listings
+  - quality-checks
   - no-auth
   - hosted
 featured: false
@@ -23,7 +23,7 @@ markdown: |-
   - **Hosted endpoint (no auth):** `https://mcp.aicarvideo.com/mcp`
   - **MCP Registry:** `com.aicarvideo/car-listing-check`
   - **License:** MIT
-  - **Tags:** `automotive`, `car-listings`, `checklist`, `no-auth`, `hosted`
+  - **Tags:** `automotive`, `listings`, `quality-checks`, `no-auth`, `hosted`
 
   ## Features
 
