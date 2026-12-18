@@ -1,0 +1,12 @@
+name: "FirstSales"
+description: "Official hosted FirstSales MCP server for finding leads, drafting cold emails, running campaigns and reading replies from an AI agent, with OAuth and per-workspace consent."
+source_url: "https://firstsales.io/"
+category: "Business Commerce MCP Servers"
+tags:
+  - "sales"
+  - "email"
+  - "crm"
+  - "sales-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/firstsales.io.ico"
+markdown: "## Overview\n\nRemote Streamable HTTP MCP server at `https://api.app.firstsales.io/mcp`, operated by FirstSales. Authorization uses OAuth with PKCE S256 and explicit organization and workspace consent.\n\n## Links\n\n- Docs: <https://developer.firstsales.io/agents/mcp-server>\n- Website: <https://firstsales.io/>\n"
+updated_at: "2026-12-19 01:00"
