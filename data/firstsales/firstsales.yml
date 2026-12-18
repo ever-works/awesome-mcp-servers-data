@@ -1,5 +1,5 @@
 name: "FirstSales"
-description: "Official hosted FirstSales MCP server for finding leads, drafting cold emails, running campaigns and reading replies from an AI agent, with OAuth and per-workspace consent."
+description: "Official hosted, read-only FirstSales MCP server: AI agents read campaigns, contacts, companies, deals, activities and mailbox warm-up data, with OAuth and per-workspace consent."
 source_url: "https://firstsales.io/"
 category: "Business Commerce MCP Servers"
 tags:
