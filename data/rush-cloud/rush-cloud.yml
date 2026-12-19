@@ -1,6 +1,6 @@
 name: Rush
 description: "Hosted MCP server for Rush: hand a task to a cloud agent that works in its own sandbox and returns a pull request, report, files or an answer, with the cost of every run. $1 free to start; OAuth sign-in."
-source_url: https://getrush.ai/docs/concepts/mcp-server/
+source_url: https://getrush.ai/docs/concepts/mcp-server/?utm_source=everworks-mcp-servers
 category: code-execution-automation-mcp-servers
 tags:
   - mcp
@@ -19,7 +19,7 @@ markdown: |-
 
   - **Name:** Rush
   - **Category:** Code Execution Automation MCP Servers
-  - **Setup guide:** https://getrush.ai/docs/concepts/mcp-server/
+  - **Setup guide:** https://getrush.ai/docs/concepts/mcp-server/?utm_source=everworks-mcp-servers
   - **Repository (client plugins and setup; the service itself is hosted):** https://github.com/phnx-labs/rush-mcp
   - **Hosted endpoint:** `https://api.phoenix.so/mcp` (Streamable HTTP, OAuth 2.1 with PKCE)
 
