@@ -6,7 +6,7 @@ Hosted MCP server for Rush, where a company builds its own agents and Rush runs 
 
 - **Name:** Rush
 - **Category:** Code Execution Automation MCP Servers
-- **Setup guide:** https://getrush.ai/docs/concepts/mcp-server/
+- **Setup guide:** https://getrush.ai/docs/concepts/mcp-server/?utm_source=everworks-mcp-servers
 - **Repository (client plugins and setup; the service itself is hosted):** https://github.com/phnx-labs/rush-mcp
 - **Hosted endpoint:** `https://api.phoenix.so/mcp` (Streamable HTTP, OAuth 2.1 with PKCE)
 
