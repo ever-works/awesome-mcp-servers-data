@@ -10,7 +10,7 @@ Official MCP server of Fax for Agents, a fax API for AI agents. It sends and rec
 - **Docs:** https://faxforagents.com/mcp/
 - **npm:** https://www.npmjs.com/package/faxforagents-mcp
 - **License:** MIT
-- **Tags:** `fax`, `communication`, `ai-agents`, `remote`, `stdio`, `oauth`
+- **Tags:** `telephony`, `communication`, `ai-agents`, `remote`, `stdio`, `oauth`
 
 ## Features
 

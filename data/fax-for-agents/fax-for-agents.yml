@@ -3,7 +3,7 @@ description: "Official MCP server of Fax for Agents, a fax API for AI agents. It
 source_url: https://github.com/faxforagents/mcp
 category: communication
 tags:
-  - fax
+  - telephony
   - communication
   - ai-agents
   - remote
@@ -24,7 +24,7 @@ markdown: |-
   - **Docs:** https://faxforagents.com/mcp/
   - **npm:** https://www.npmjs.com/package/faxforagents-mcp
   - **License:** MIT
-  - **Tags:** `fax`, `communication`, `ai-agents`, `remote`, `stdio`, `oauth`
+  - **Tags:** `telephony`, `communication`, `ai-agents`, `remote`, `stdio`, `oauth`
 
   ## Features
 
