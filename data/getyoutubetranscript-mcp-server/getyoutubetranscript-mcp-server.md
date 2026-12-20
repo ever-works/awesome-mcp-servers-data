@@ -8,8 +8,8 @@ Hosted MCP server for YouTube data. It returns video transcripts in any availabl
 - **Category:** Multimedia
 - **Source URL:** https://getyoutubetranscript.com/youtube-mcp-server
 - **Hosted endpoint:** `https://getyoutubetranscript.com/api/mcp` (Streamable HTTP)
-- **Repository:** https://github.com/tubeagentkit/youtube-mcp (MIT)
-- **Tags:** `youtube`, `transcripts`, `captions`, `video`, `remote`, `oauth`
+- **Repository:** https://github.com/tubeagentkit/youtube-mcp (MIT; client plugins and a local stdio server that calls the hosted API, the service itself is hosted)
+- **Tags:** `youtube`, `transcripts`, `subtitles`, `video`, `remote`, `oauth`
 
 ## Features
 
