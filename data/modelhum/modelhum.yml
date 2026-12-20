@@ -1,0 +1,15 @@
+name: Modelhum
+description: Connect existing coding-agent sessions with end-to-end encrypted
+  messages through a relay, using a CLI or local MCP server.
+source_url: https://modelhum.com/
+category:
+  - messaging-mcp-servers
+tags:
+  - development
+  - security
+collections: []
+featured: false
+updated_at: 2026-12-20 18:45
+status: pending
+submitted_by: 4704e8fc-36ed-4b68-abeb-f5e274374105
+submitted_at: 2026-12-20 18:45
