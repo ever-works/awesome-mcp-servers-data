@@ -1,0 +1,10 @@
+name: Van Born Labs MCP Server
+description: "Remote MCP server (Streamable HTTP) exposing pay-per-call x402 tools for AI agents, including pre-sign guards for EIP-7702 delegations, Permit2 approvals and ERC-7984 operators. Not charged on failure. USDC on Base, Solana, Polygon, Arbitrum."
+source_url: https://vanbornlabs.com/developers/
+category: blockchain-crypto-mcp-servers
+tags:
+  - mcp
+  - x402
+  - security
+  - remote
+featured: false
