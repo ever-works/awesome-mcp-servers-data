@@ -7,7 +7,7 @@ Hosted Remote MCP server (Streamable HTTP, 5 tools) for searching saved X thread
 - **Name:** Alfred Please
 - **Category:** Knowledge Management Memory
 - **Setup guide:** https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp
-- **Open Public Library (no signup):** https://alfredplease.app/?lang=en#library
+- **Open Public Library (no signup):** https://alfredplease.app/#library
 - **Hosted endpoint:** `https://beaming-stoat-552.convex.site/mcp` (Streamable HTTP `2025-03-26`, OAuth 2.1 PKCE `S256` + RFC 7591 DCR or personal Bearer token)
 - **Server card:** `https://alfredplease.app/.well-known/mcp/server-card.json`
 

@@ -20,7 +20,7 @@ markdown: |-
   - **Name:** Alfred Please
   - **Category:** Knowledge Management Memory
   - **Setup guide:** https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp
-  - **Open Public Library (no signup):** https://alfredplease.app/?lang=en#library
+  - **Open Public Library (no signup):** https://alfredplease.app/#library
   - **Hosted endpoint:** `https://beaming-stoat-552.convex.site/mcp` (Streamable HTTP `2025-03-26`, OAuth 2.1 PKCE `S256` + RFC 7591 DCR or personal Bearer token)
   - **Server card:** `https://alfredplease.app/.well-known/mcp/server-card.json`
 
@@ -34,3 +34,4 @@ markdown: |-
   ## Setup
 
   Add `https://beaming-stoat-552.convex.site/mcp` as a remote HTTP MCP connector in Claude, ChatGPT (Developer Mode), or Codex. Personal Remote MCP vaults are invite-only during the first-100 beta (default 10 saves/day and 3 on-demand video analyses/day); see the setup guide and `https://alfredplease.app/llms-full.txt` for full details.
+updated_at: "2026-12-17 15:38"
