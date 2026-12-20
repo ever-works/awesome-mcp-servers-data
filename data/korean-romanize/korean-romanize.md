@@ -5,15 +5,16 @@ Free hosted MCP server that converts Korean Hangul text (addresses, place names,
 ## Basic Info
 
 - **Name:** Korean Romanize
-- **Category:** AI Integration MCP Servers
-- **Website:** https://korean-romanize.pages.dev
+- **Category:** Translation
+- **Website:** https://korean-romanize.pages.dev/home
 - **Hosted endpoint:** `https://korean-romanize.pages.dev/mcp` (Streamable HTTP, no auth)
 
 ## Features
 
 - One tool, `romanize`: Hangul in, Revised Romanization out.
 - Handles addresses, place names, menus and signage, including road-name suffixes (for example `teheran-ro`).
-- Open endpoint: no key, no account, no rate-limited trial.
+- Open endpoint: no key, no account, no rate-limited trial. A free HTTP API and an x402 endpoint ($0.002 USDC per call on Base) serve the same conversion.
+- Source: https://github.com/GeunwooH/korean-romanize (MIT).
 
 ## Example
 
