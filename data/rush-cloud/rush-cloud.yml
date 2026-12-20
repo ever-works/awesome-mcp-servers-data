@@ -1,11 +1,11 @@
 name: Rush
-description: "Hosted MCP server for Rush: hand a task to a cloud agent that works in its own sandbox and returns a pull request, report, files or an answer, with the cost of every run. $1 free to start; OAuth sign-in."
-source_url: https://getrush.ai/docs/concepts/mcp-server/?utm_source=everworks-mcp-servers
+description: "Hosted MCP server for Rush: hand a task to a cloud agent that works in its own sandbox and returns a pull request, report, files or an answer, with the cost of every run. Paid plans from $40 per member a month, AI model not included; OAuth sign-in."
+source_url: https://getrush.ai/docs/concepts/mcp-server/
 category: code-execution-automation-mcp-servers
 tags:
   - mcp
-  - cloud-agents
-  - coding-agents
+  - ai-agents
+  - coding
   - automation
   - hosted
 featured: false
@@ -19,7 +19,7 @@ markdown: |-
 
   - **Name:** Rush
   - **Category:** Code Execution Automation MCP Servers
-  - **Setup guide:** https://getrush.ai/docs/concepts/mcp-server/?utm_source=everworks-mcp-servers
+  - **Setup guide:** https://getrush.ai/docs/concepts/mcp-server/
   - **Repository (client plugins and setup; the service itself is hosted):** https://github.com/phnx-labs/rush-mcp
   - **Hosted endpoint:** `https://api.phoenix.so/mcp` (Streamable HTTP, OAuth 2.1 with PKCE)
 
@@ -33,5 +33,9 @@ markdown: |-
 
   ## Setup
 
-  Add `https://api.phoenix.so/mcp` as a remote MCP server in Claude, ChatGPT, Codex, Cursor or any MCP client that supports OAuth, then sign in to Rush. There is no API key or client ID to configure. A new account gets $1 of free usage; after that, runs are paid from prepaid credits.
+  Add `https://api.phoenix.so/mcp` as a remote MCP server in Claude, ChatGPT, Codex, Cursor or any MCP client that supports OAuth, then sign in to Rush. There is no API key or client ID to configure.
+
+  ## Pricing
+
+  Pro is $40 per member a month (40 cloud computer hours a month per member, pooled for the team, 4 runs at once) and Max is $300 per member a month (200 hours, 12 runs at once). The AI model is not included: runs use the team's own Claude or ChatGPT subscription or an API key. Rush is made by Phoenix Horizon, Inc.
 updated_at: "2026-12-17 19:52"
