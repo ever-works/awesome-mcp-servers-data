@@ -1,0 +1,31 @@
+name: SealedIn MCP
+description: Discover models, prices and official documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
+source_url: https://github.com/sealedin/sealedin.github.io/tree/main/mcp
+category: AI Integration MCP Servers
+tags:
+  - ai
+  - api
+  - privacy
+markdown: |
+  ## Overview
+
+  SealedIn MCP provides public read-only model and documentation discovery for an AI API router. No account, email, registration or API key is required for public MCP discovery. The model catalog includes uncensored models and abliterated routes.
+
+  ## Connect
+
+  Remote Streamable HTTP endpoint: https://sealedin-mcp.vercel.app/mcp
+
+  Local client: `npx -y sealedin-mcp@0.2.0`, requiring Node.js 22 or later. Source is MIT licensed.
+
+  ## Tools
+
+  - sealedin_list_models: model IDs, prices and routes
+  - sealedin_get_model: exact model lookup
+  - sealedin_read_docs: official integration documentation
+  - sealedin_search_docs: documentation search
+
+  ## Pricing and privacy
+
+  Public discovery is free. Optional local inference requires explicit opt-in and a prepaid SealedIn key. The inference gateway uses Intel TDX and in-enclave TLS, subject to documented trust assumptions. The HTTPS MCP adapter does not independently verify gateway attestation.
+
+  Documentation: https://sealedin.ai/mcp
