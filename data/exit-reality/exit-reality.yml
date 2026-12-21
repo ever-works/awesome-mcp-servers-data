@@ -1,30 +1,29 @@
-name: Exit Reality
-description: "Hosted MCP server pricing the sell side of Solana tokens: round-trip exit cost, Token-2022 exit risks and a size sweep. Free tools plus a 10-call trial, then 0.005 USDC per call via x402 on Solana."
+name: "Exit Reality"
+description: "Hosted MCP server that prices the sell side of Solana tokens: round-trip exit cost, Token-2022 exit risks and a size sweep. It reads quotes and mint data and places no trades. Two free tools and a 10-call trial, then 0.005 USDC per call via x402 on Solana. The MIT repository holds a stdio bridge; the pricing engine is hosted."
 source_url: https://github.com/5xbb/exitreality-mcp
 category: blockchain-crypto-mcp-servers
 tags:
   - solana
   - crypto
-  - token-risk
+  - rug-check
   - x402
   - remote
   - defi
 featured: false
-brand: Exit Reality
+brand: "Exit Reality"
 markdown: |-
-
   # Exit Reality
 
-  Hosted MCP server that prices the sell side of Solana tokens. A buy quote is not an exit: a token can quote a 0.0% sell and still be unsellable, or sell at a steep discount the moment you are the seller. Exit Reality quotes the buy, then the sell of the exact tokens received, reads the mint account for Token-2022 exit risks, and returns a verdict, round-trip cost, both legs, policy and a size sweep.
+  Hosted MCP server that prices the sell side of Solana tokens. A buy quote is not an exit: a token can quote a 0.0% sell and still be unsellable, or sell at a steep discount the moment you are the seller. Exit Reality quotes the buy, then the sell of the exact tokens received, reads the mint account for Token-2022 exit risks, and returns a verdict, round-trip cost, both legs, policy and a size sweep. It reads quotes and mint data and places no trades.
 
   ## Basic Info
 
   - **Name:** Exit Reality
   - **Category:** Blockchain Crypto Mcp Servers
   - **Source URL:** https://github.com/5xbb/exitreality-mcp
-  - **Docs:** https://exitreality.archlinuxonthinkpad.workers.dev/llms.txt
-  - **License:** MIT
-  - **Tags:** `solana`, `crypto`, `token-risk`, `x402`, `remote`, `defi`
+  - **Website:** https://exitreality.archlinuxonthinkpad.workers.dev/
+  - **License:** MIT for the stdio bridge in the repository; the pricing engine is a hosted service
+  - **Tags:** `solana`, `crypto`, `rug-check`, `x402`, `remote`, `defi`
 
   ## Features
 
@@ -35,6 +34,7 @@ markdown: |-
 
   ## Setup
 
-  - Hosted (no install): connect any MCP client to `https://exitreality.archlinuxonthinkpad.workers.dev/mcp` (Streamable HTTP). `initialize`/`tools/list`, `exit_radar` and `wallet_scan` are free; new clients get a 10-call trial; paid calls are 0.005 USDC via x402 v2 on Solana.
+  - Hosted (no install): connect any MCP client to `https://exitreality.archlinuxonthinkpad.workers.dev/mcp` (Streamable HTTP). `initialize`/`tools/list`, `exit_radar` and `wallet_scan` are free; new clients get a 10-call trial; paid calls are 0.005 USDC via x402 v2 on Solana (`launch_board` is 0.01 USDC), or 10 calls for 0.05 USDC paid by a plain wallet transfer.
   - Optional stdio bridge: see the repository README.
   - Official MCP registry: `io.github.Felixdunn/exit-reality`.
+updated_at: "2026-12-21 08:23"
