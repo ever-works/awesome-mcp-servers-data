@@ -39,39 +39,5 @@ markdown: |-
 
   ## Setup
 
-  Add `https://mcp.carsxe.com/mcp` as a remote MCP server in a client that supports Streamable HTTP. Clients that support OAuth run an OAuth 2.1 Authorization Code + PKCE flow; other clients can use a CarsXE API 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  Add `https://mcp.carsxe.com/mcp` as a remote MCP server in a client that supports Streamable HTTP. Clients that support OAuth run an OAuth 2.1 Authorization Code + PKCE flow; other clients can use a CarsXE API key.
+updated_at: "2026-12-21 09:35"
