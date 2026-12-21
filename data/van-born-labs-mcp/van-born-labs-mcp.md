@@ -16,7 +16,7 @@ Van Born Labs runs pay-per-call APIs that AI agents pay for over x402 (v2). No a
 
 ## Pricing
 
-Pay per successful call in USDC. Guards are $0.05 per call. Informational data only. Not financial advice.
+Pay per successful call in USDC: most endpoints cost $0.01 or $0.02, the guards $0.05. Prepaid credit packs ($10, $50, $250) are also sold by card or in USDC. Informational data only. Not financial advice.
 
 ## Links
 
