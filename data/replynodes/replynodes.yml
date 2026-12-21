@@ -1,0 +1,18 @@
+name: ReplyNodes
+description: "Remote MCP server and web data API for AI agents: URL to Markdown,
+  web search, company and competitor research, Logo API and Brand Extraction
+  API."
+source_url: https://replynodes.com/mcp
+category:
+  - web-search-mcp-servers
+tags:
+  - content-extraction
+  - markdown
+  - remote
+  - web-search
+collections: []
+featured: false
+updated_at: 2026-12-21 15:19
+status: pending
+submitted_by: 747add48-f18a-451c-a6ff-bd85c86d5119
+submitted_at: 2026-12-21 15:19
