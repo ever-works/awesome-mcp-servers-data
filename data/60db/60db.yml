@@ -1,0 +1,26 @@
+name: "60db"
+description: "Official 60db MCP server (hosted with OAuth, or MIT source): text to speech, speech to text with diarization, voice cloning, meeting notes, AI music, SIP dialer and call analysis."
+source_url: https://60db.ai/
+category: Media Processing MCP Servers
+tags:
+  - text-to-speech
+  - speech-to-text
+  - audio
+  - voice-ai
+featured: false
+icon_url: https://icons.duckduckgo.com/ip3/60db.ai.ico
+markdown: |-
+  ## Overview
+
+  60db is an AI voice platform for developers. Text to speech has a library of about 250 voices; the site gives streaming under 200 ms for Hindi and English. Speech to text covers 40+ languages in real time and from files, with speaker diarization. It also offers voice cloning (of your own voice, or with the owner's consent), Smriti memory for agents, Judge (a decision model API) and telephony with phone numbers and SIP trunking. There is a REST and WebSocket API, a hosted MCP server at `https://mcp.60db.ai/mcp` (OAuth) and an open-source MCP server repo.
+
+  ## Pricing
+
+  Freemium. A free plan includes 3,000 credits a month; paid plans start at $6 a month.
+
+  ## Links
+
+  - Website: <https://60db.ai/>
+  - Docs: <https://docs.60db.ai/>
+  - MCP server: <https://github.com/60db-ai/mcp>
+updated_at: "2026-12-21 08:45"
