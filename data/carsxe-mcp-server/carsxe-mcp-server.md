@@ -25,23 +25,3 @@ Official CarsXE MCP server at https://mcp.carsxe.com/mcp (Streamable HTTP, OAuth
 ## Setup
 
 Add `https://mcp.carsxe.com/mcp` as a remote MCP server in a client that supports Streamable HTTP. Clients that support OAuth run an OAuth 2.1 Authorization Code + PKCE flow; other clients can use a CarsXE API key.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
