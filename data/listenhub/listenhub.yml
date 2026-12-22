@@ -1,0 +1,15 @@
+name: ListenHub
+description: AI content creation platform featuring an MCP server. Easily
+  convert text, links, or documents into audio, images, videos, and podcasts.
+source_url: https://listenhub.ai/
+category:
+  - content-creation-generation-mcp-servers
+  - media-processing-mcp-servers
+  - text-to-speech
+tags: []
+collections: []
+featured: false
+updated_at: 2026-12-22 04:57
+status: pending
+submitted_by: 7ce2b8a7-b65a-401b-8f5d-0a34b29203d3
+submitted_at: 2026-12-22 04:57
