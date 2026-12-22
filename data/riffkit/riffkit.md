@@ -1,6 +1,6 @@
 # Riffkit
 
-Hosted MCP server for changing what is in a short video. Give your assistant a clip you have the right to use and name one change, such as the outfit, the person, the place or the product, and Riffkit renders the clip again with the same shots, framing and timing. It can also turn a TikTok into a new video for your product, or make a short vertical video from a written idea.
+Hosted MCP server for changing what is in a short video. Give your assistant a clip you have the right to use and name one change, such as the outfit, the person, the place or the product, and Riffkit renders the clip again with the same shots, framing and timing. It can also turn a TikTok into a new video for your product, or make a short vertical video from a written idea. Its terms require the written consent of every real person shown or replaced in a video.
 
 ## Basic Info
 
@@ -27,4 +27,4 @@ Add `https://mcp.riffkit.ai/mcp` as a remote MCP server in a client that support
 
 ## Pricing
 
-Free to sign up, no card needed. Videos use credits; plans are at https://riffkit.ai/pricing.
+Free to sign up, no card needed. Videos use credits; paid plans start at $15 a month, or $12 a month billed yearly (https://riffkit.ai/pricing).
