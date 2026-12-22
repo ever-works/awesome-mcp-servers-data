@@ -1,23 +1,17 @@
-# SwipeHarbor MCP
+# SwipeHarbor Ad Intelligence MCP
 
-Hosted MCP server for the SwipeHarbor ad library. It searches native and video ads from NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, YouTube and Rumble by keyword, advertiser or landing page domain, and returns the ad text, the dates it was seen, the redirect chain, the landing page and timed transcripts of Rumble video ads.
+Hosted Streamable HTTP MCP server for cross-platform direct-response ad intelligence, live market & funnel trends, HTTP-verified redirect chains, and spoken Rumble video ad transcripts across 13 live ad networks (AppLovin/Axon, Meta, NewsBreak, SmartNews, Outbrain/Teads, Taboola, MGID, RevContent, MSN Native, Yahoo Native, Dianomi, YouTube, and Rumble).
 
 ## Basic Info
 
-- **Name:** SwipeHarbor MCP
-- **Category:** Marketing
+- **Name:** SwipeHarbor Ad Intelligence MCP
+- **Category:** Marketing & Sales MCP Servers
 - **Source URL:** https://swipeharbor.com/mcp
 - **Hosted endpoint:** `https://swipeharbor.com/mcp` (Streamable HTTP)
-- **Tags:** `advertising`, `ads`, `marketing`, `research`, `remote`, `oauth`
+- **Official MCP Registry:** `com.swipeharbor/swipeharbor`
+- **Tags:** `marketing`, `ad-spy`, `applovin`, `meta-ads`, `native-ads`, `funnel-analysis`, `remote`
 
 ## Features
 
-- `search_ads`: search the nine networks, newest first or by how long an ad ran.
-- `get_ad_evidence` and `get_funnel`: one ad in full, with its redirect hops and landing page.
-- `compare_ads`: two to four ads side by side.
-- `research_groups`: group ads on one network by advertiser or destination domain.
-- Saved ads, collections and watchlists for advertisers or keywords.
-
-## Setup
-
-Add `https://swipeharbor.com/mcp` to an MCP client and sign in with OAuth, or use a Bearer token from the SwipeHarbor account. MCP access is part of the paid Pro plan.
+- 13 hosted MCP tools covering cross-network ad search, brand & `/xray/<domain>` dossiers, HTTP redirect-chain funnel audits, Domain Pulse, spoken Rumble video transcripts, AppLovin/Axon DTC funnels, and workspace saves/watchlists.
+- Connects via OAuth 2.0 (`swipeharbor:mcp`) or Bearer token (`shmcp_...`) in Claude, ChatGPT, Cursor, and VS Code.
