@@ -1,0 +1,13 @@
+name: "Maestro Ad Library MCP"
+description: "Search LinkedIn and Meta ads by advertiser or keyword, compare creative formats and open the source records. Public research needs no API key."
+source_url: "https://maestrogtm.com/b2b-ad-library/connect/"
+category: "marketing-sales-mcp-servers"
+tags: 
+  - advertising
+  - marketing
+  - linkedin
+  - research
+  - remote
+featured: false
+markdown: "# Maestro Ad Library MCP\n\nA marketing team can use the server to find recent ads for a specific company, then compare the offers and calls to action on the original records.\n\n## Connection\n\nAdd `https://library.maestrogtm.com/mcp` as a remote Streamable HTTP server. Public search is free without an account. Personal features such as saving ads to boards require authentication.\n\n## Example\n\nCall `search_ads` with these arguments.\n\n```json\n{\"advertiser\":\"HubSpot\",\"sort\":\"newest\",\"limit\":2}\n```\n\nOpen the returned ad URLs to check the original copy. An ad appearing in the archive does not tell you how many sales it generated.\n\n[Setup and authentication guide](https://maestrogtm.com/b2b-ad-library/connect/)\n"
+updated_at: "2026-12-22 15:33"
