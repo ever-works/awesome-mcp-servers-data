@@ -1,0 +1,38 @@
+name: Social0 MCP
+description: Hosted MCP server (OAuth) for Social0 that lets AI agents schedule and publish posts to X, LinkedIn, Instagram, Facebook Pages, Threads, TikTok, YouTube, Pinterest and Bluesky.
+source_url: https://social0.app/mcp
+category: Api Integration Mcp Servers
+tags:
+  - social-media
+  - multi-platform
+  - scheduling
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Social0 MCP is the hosted Model Context Protocol server for Social0, a social media scheduler. Agents connect over streamable HTTP with OAuth and can list connected accounts, schedule or publish posts with media, and check publish status.
+
+
+  ## Supported Platforms
+
+
+  - X, LinkedIn, Instagram, Facebook Pages, Threads, TikTok, YouTube, Pinterest, Bluesky
+
+
+  ## Links
+
+
+  - Endpoint: https://mcp.social0.app/mcp
+
+  - Source: https://github.com/Abhishek-B-R/social0-mcp
+
+  - Official registry name: io.github.Abhishek-B-R/social0-mcp
+
+
+  ## Pricing
+
+
+  Included on every plan, the free plan too.
+brand: Social0
+updated_at: 2026-12-22 09:00
