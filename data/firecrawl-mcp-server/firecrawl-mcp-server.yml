@@ -1,11 +1,5 @@
-name: Firecrawl MCP Server
-description: Firecrawl MCP server turns websites into clean, LLM-ready data by
-  scraping URLs into markdown or structured JSON, crawling sites, searching the
-  web, extracting structured data, and providing browser interaction tools. It
-  offers 13+ tools including scraping, crawling, mapping, extraction,
-  agent-based research, and persistent browser sessions for multi-step
-  automation. Widely used for web research, competitor audits, and data
-  gathering directly in AI coding environments.
+name: "Firecrawl MCP Server"
+description: "Firecrawl MCP server turns websites into Markdown or structured JSON by searching the web, scraping URLs, crawling and mapping sites, and interacting with dynamic pages. It also connects agents to Firecrawl Alexandria, a library of structured data providers for finance, people, jobs, public records, research and sports."
 source_url: https://github.com/mendableai/firecrawl
 category: Web Scraping
 tags:
@@ -13,37 +7,25 @@ tags:
   - content-extraction
   - browser-automation
 featured: true
-markdown: >-
+brand: "Firecrawl"
+markdown: |-
   ## Features
 
-
-  - **firecrawl_scrape**: Scrape any URL into clean markdown or structured JSON
-  with options for mobile rendering, tag filtering, JavaScript waiting.
-
-  - **firecrawl_search**: Web search with content extraction and time-based
-  filtering.
-
-  - **firecrawl_crawl / firecrawl_check_crawl_status**: Asynchronous site
-  crawling with depth, deduplication, domain constraints.
-
+  - **firecrawl_scrape**: Scrape any URL into clean markdown or structured JSON with options for mobile rendering, tag filtering, JavaScript waiting.
+  - **firecrawl_search**: Web search with content extraction and time-based filtering.
+  - **firecrawl_crawl / firecrawl_check_crawl_status**: Asynchronous site crawling with depth, deduplication, domain constraints.
   - **firecrawl_map**: Discover indexed URLs on a site.
+  - **firecrawl_extract**: LLM-based structured data extraction using JSON schema.
+  - **firecrawl_agent / firecrawl_agent_status**: Autonomous research agent for browsing, searching, compiling reports.
+  - **firecrawl_interact**: Interactive page actions like clicking, form filling using natural language or Playwright; supports logged-in sessions.
+  - **firecrawl_browser_* tools**: Persistent browser session management via CDP.
+  - **alexandria_library_search / alexandria_library_read**: Find and call structured data providers in Firecrawl Alexandria.
 
-  - **firecrawl_extract**: LLM-based structured data extraction using JSON
-  schema.
+  ## Firecrawl Alexandria
 
-  - **firecrawl_agent / firecrawl_agent_status**: Autonomous research agent for
-  browsing, searching, compiling reports.
-
-  - **firecrawl_interact**: Interactive page actions like clicking, form filling
-  using natural language or Playwright; supports logged-in sessions.
-
-  - **firecrawl_browser_* tools**: Persistent browser session management via
-  CDP.
-
+  [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) is a library of data providers that agents can call through the same MCP server, for finance, people, jobs, public records, research, sports and more. Agents look up a provider and its inputs with `alexandria_library_search`, then get typed, sourced records with `alexandria_library_read`. Looking up a tool is free; running it uses credits from the same Firecrawl account.
 
   ## Pricing
 
-
   Free tier available; paid plans start at $16/month.
-brand: Firecrawl
-updated_at: 2026-04-22 20:55
+updated_at: "2026-12-23 08:45"
