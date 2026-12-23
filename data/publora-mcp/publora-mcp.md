@@ -14,4 +14,4 @@ Publora MCP is the hosted Model Context Protocol server for Publora, a social me
 
 ## Pricing
 
-MCP access is included on every plan. The free Starter plan covers 3 connected accounts and 15 posts a month, with all platforms except X and no card. Pro is billed per connected account, from $5.99 a month for each of the first 5, and includes X. Agency starts at $59 a month with 10 accounts and separate client workspaces.
+MCP access is included on every plan. The free Starter plan covers 3 connected accounts and 15 posts a month, with up to 3 posts scheduled at a time and no more than 7 days ahead. It includes all platforms except X and needs no card. Pro is billed per connected account, from $5.99 a month for each of the first 5, and includes X. Agency starts at $59 a month with 10 accounts and separate client workspaces.
