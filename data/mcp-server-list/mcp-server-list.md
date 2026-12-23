@@ -1,6 +1,6 @@
 # MCP Server List
 
-Directory of open-source MCP servers that you search by task and by tool. Each server page shows what its tools can read, change or delete, which keys it needs and how to set it up. A person reads the source before a server is listed.
+Directory of open-source MCP servers that you search by task and by tool. Server pages show what the tools can access, which keys the server needs and how to set it up. A person reads the source before a server is listed.
 
 ## Basic Info
 
