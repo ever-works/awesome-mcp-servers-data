@@ -12,7 +12,7 @@ Hosted remote MCP server and x402 HTTP API that checks an x402 seller before an 
 - **MCP Registry:** `io.github.konstantinbozukov/pathmint`
 - **x402 discovery:** https://pathmint.edge.report/.well-known/x402
 - **OpenAPI:** https://pathmint.edge.report/openapi.json
-- **Tags:** `x402`, `payments`, `verification`, `seller-check`, `security`, `hosted`, `remote`, `streamable-http`
+- **Tags:** `x402`, `payments`, `verification`, `security`, `hosted`, `remote`
 
 ## Features
 
@@ -31,7 +31,7 @@ Add `https://pathmint.edge.report/mcp` as a remote MCP server in a client that s
 claude mcp add --transport http pathmint https://pathmint.edge.report/mcp
 ```
 
-No API key or account is needed to connect.
+No API key or account is needed to connect. The paid tools return the address of the paid x402 endpoint: the agent pays there in USDC from its own Base wallet and gets the report back. Pathmint comes from the operator of Edge Signals, which supplies its token risk checks.
 
 ## Pricing
 
