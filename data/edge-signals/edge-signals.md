@@ -12,7 +12,7 @@ Hosted remote MCP server and x402 HTTP API for AI agents that need live on-chain
 - **MCP Registry:** `io.github.konstantinbozukov/edge-signals`
 - **x402 discovery:** https://signals.edge.report/.well-known/x402
 - **OpenAPI:** https://signals.edge.report/openapi.json
-- **Tags:** `finance`, `market-data`, `crypto`, `gas`, `token-risk`, `x402`, `hosted`, `remote`, `streamable-http`
+- **Tags:** `finance`, `market-data`, `crypto`, `blockchain`, `rug-check`, `x402`, `hosted`, `remote`
 
 ## Features
 
@@ -32,7 +32,7 @@ Add `https://signals.edge.report/mcp` as a remote MCP server in a client that su
 claude mcp add --transport http edge-signals https://signals.edge.report/mcp
 ```
 
-No API key or account is needed to connect.
+No API key or account is needed to connect. The paid tools return the address of the paid x402 endpoint: the agent pays there in USDC from its own Base wallet and gets the data back. The server only reads data; it places no trades.
 
 ## Pricing
 
