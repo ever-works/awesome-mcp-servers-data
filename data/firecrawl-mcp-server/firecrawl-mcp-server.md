@@ -8,6 +8,11 @@
 - **firecrawl_agent / firecrawl_agent_status**: Autonomous research agent for browsing, searching, compiling reports.
 - **firecrawl_interact**: Interactive page actions like clicking, form filling using natural language or Playwright; supports logged-in sessions.
 - **firecrawl_browser_* tools**: Persistent browser session management via CDP.
+- **alexandria_library_search / alexandria_library_read**: Find and call structured data providers in Firecrawl Alexandria.
+
+## Firecrawl Alexandria
+
+[Firecrawl Alexandria](https://alexandria.firecrawl.dev/) is a library of data providers that agents can call through the same MCP server, for finance, people, jobs, public records, research, sports and more. Agents look up a provider and its inputs with `alexandria_library_search`, then get typed, sourced records with `alexandria_library_read`. Looking up a tool is free; running it uses credits from the same Firecrawl account.
 
 ## Pricing
 
