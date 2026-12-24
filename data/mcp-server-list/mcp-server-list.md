@@ -22,7 +22,7 @@ Directory of open-source MCP servers that you search by task and by tool. Server
 
 ## Limits
 
-It is a small, hand-picked list, not a full index. Only servers with a public repository and an open-source license are accepted.
+It is a small, hand-picked list, not a full index. Only servers with a public repository and an open-source license are accepted. Eight of the 88 servers listed on December 24, 2026 come from the company that runs the list.
 
 ## Pricing
 
