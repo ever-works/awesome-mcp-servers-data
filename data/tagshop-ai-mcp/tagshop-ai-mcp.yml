@@ -1,0 +1,13 @@
+name: Tagshop AI MCP
+description: Remote MCP server to generate AI images, videos, voiceovers and
+  talking avatar videos from Claude, ChatGPT or Cursor.
+source_url: https://tagshop.ai/ai-mcp
+category:
+  - media-processing-mcp-servers
+tags: []
+collections: []
+featured: false
+updated_at: 2026-12-24 13:26
+status: pending
+submitted_by: 2b95a890-d2ca-4d18-99e2-2ee42d65638e
+submitted_at: 2026-12-24 13:26
