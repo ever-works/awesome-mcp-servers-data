@@ -7,10 +7,11 @@ Hosted MCP server from Inbox eSIM, a travel eSIM store. An agent can look up mob
 - Find eSIM plans for a country or region, with data, days and the price in US dollars
 - Compare eSIM prices for one country across brands, cheapest first, each price with the date it was read
 - Check whether a phone model is likely to take an eSIM
+- Start the purchase of one plan and get a payment link, which the customer or an agent with its own payment method can pay
 - Make one cart link for a trip to several countries or for several phones
 - Look up an order's status with its order number and email
 
-The server never charges anything by itself; the customer pays for an order separately.
+An order is paid separately, through its payment or cart link.
 
 ## Pricing
 
