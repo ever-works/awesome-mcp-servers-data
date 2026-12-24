@@ -1,6 +1,6 @@
 # x402 Trading Intel & Public Data MCP
 
-Hosted remote MCP server and x402 HTTP API with 22 pay-per-call market and public-data tools: token safety checks, perp funding and basis arbitrage, new DEX pool scans, prediction markets, crypto and Google News, weather and air quality, Steam, App Store and Google Play reviews, Hacker News, ATS and remote jobs, Substack, Telegram and Bluesky posts, website tech stack and sitemaps, YouTube channel videos and Google Trends.
+Hosted remote MCP server and x402 HTTP API with 25 pay-per-call market and public-data tools: token safety checks, perp funding and basis arbitrage, new DEX pool scans, prediction markets, crypto and Google News, weather and air quality, Steam, App Store and Google Play reviews, Hacker News, ATS and remote jobs, Substack, Telegram and Bluesky posts, website tech stack and sitemaps, YouTube channel videos and Google Trends.
 
 ## Basic Info
 
@@ -14,9 +14,10 @@ Hosted remote MCP server and x402 HTTP API with 22 pay-per-call market and publi
 
 ## Features
 
-- 22 tools covering crypto market intelligence and public web data, priced at 0.002 to 0.01 USDC per call on Base.
+- 25 read-only tools covering crypto market intelligence and public web data, priced at 0.002 to 0.01 USDC per call on Base.
 - Free tier of 5 tool calls per day per IP address on the hosted MCP server; prepaid API keys are available for larger volumes.
 - Local stdio MCP client in the repository pays x402 calls from a wallet you provide.
+- Token scores and verdicts are automated heuristics that can miss risks; the maker says they are not financial or security advice.
 
 ## Setup
 

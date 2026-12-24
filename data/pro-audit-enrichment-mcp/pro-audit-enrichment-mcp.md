@@ -10,7 +10,7 @@ Hosted remote MCP server and x402 HTTP API with 4 pay-per-call security and enri
 - **Hosted endpoint:** `https://x402-pro-audit.ibrahimates146.workers.dev/mcp` (Streamable HTTP)
 - **Website:** https://x402-pro-audit.ibrahimates146.workers.dev
 - **x402 discovery:** https://x402-pro-audit.ibrahimates146.workers.dev/.well-known/x402
-- **Tags:** `security`, `audit`, `enrichment`, `x402`, `hosted`, `remote`
+- **Tags:** `security`, `auditing`, `enrichment`, `x402`, `hosted`, `remote`
 
 ## Features
 
