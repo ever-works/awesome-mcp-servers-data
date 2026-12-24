@@ -1,0 +1,16 @@
+name: Spritemo
+description: AI 2D sprite sheet generator turning text or character art into
+  frame-consistent walk, idle, jump & attack sheets for Unity and Godot. Free
+  tier.
+source_url: https://spritemo.com/
+category:
+  - multimedia
+tags:
+  - development
+  - utilities
+collections: []
+featured: false
+updated_at: 2026-12-24 09:58
+status: pending
+submitted_by: 4f2978c3-9289-418c-9df4-9f82b7863945
+submitted_at: 2026-12-24 09:58
