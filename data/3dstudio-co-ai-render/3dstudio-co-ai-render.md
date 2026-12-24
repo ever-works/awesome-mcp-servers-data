@@ -5,7 +5,7 @@
 ## Supported Inputs and Apps
 
 - Inputs: screenshots from 3D modeling tools, hand sketches, floor plans and room photos
-- Plugins for SketchUp, Revit, Rhino, Archicad and 3ds Max, plus apps in ChatGPT and Claude
+- A plugin for SketchUp, beta plugins for Revit, Rhino, Archicad and 3ds Max, plus apps in ChatGPT and Claude
 
 ## Links
 
@@ -15,4 +15,4 @@
 
 ## Pricing
 
-11 free renders with no card. Paid plans (Lite EUR 25 a month, Pro EUR 45, Max EUR 85) add unlimited HD renders and edits.
+11 free renders with no card. Free renders carry a small logo and are for personal use. Paid plans (Lite EUR 25 a month, Pro EUR 45, Max EUR 85) add unlimited HD renders and edits, and animations are billed per clip.
