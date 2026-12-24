@@ -1,0 +1,17 @@
+name: Muart API
+description: Unified multimodal AI media API gateway & stateless remote MCP
+  server giving developers and AI agents one API key for image, video, audio &
+  3D.
+source_url: https://muart.ai/
+category:
+  - ai-integration-mcp-servers
+tags:
+  - development
+  - infrastructure
+  - cloud
+collections: []
+featured: false
+updated_at: 2026-12-24 04:04
+status: pending
+submitted_by: 67df2e13-7953-432c-93c0-751055d0148f
+submitted_at: 2026-12-24 04:04
