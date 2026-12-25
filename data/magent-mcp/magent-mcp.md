@@ -1,6 +1,6 @@
 ## Overview
 
-Magent exposes 844 deterministic clinical tools to AI agents over the Model Context Protocol: 842 peer-reviewed clinical calculators plus 2 medical code lookup tools covering ICD-10-CM, RxNorm and LOINC. Responses include primary-source clinical citations and structured output. Magent is not a medical device.
+Magent exposes 844 deterministic clinical tools to AI agents over the Model Context Protocol: 842 clinical calculators based on published formulas plus 2 medical code lookup tools covering ICD-10-CM, RxNorm and LOINC. Responses include citations and structured output. Magent is not a medical device, and its terms say the formulas were not reviewed by a named clinician. Queries are stored encrypted by the operator, so patient identifiers must not be sent.
 
 ## Access
 
@@ -10,7 +10,7 @@ Magent exposes 844 deterministic clinical tools to AI agents over the Model Cont
 
 ## Pricing
 
-$0.005 USDC per paid tool call on Base via x402. No subscription or API key.
+$0.005 USDC per paid tool call on Base via x402. No subscription or API key; paying from the stdio client takes a wallet key in its configuration.
 
 ## Links
 
