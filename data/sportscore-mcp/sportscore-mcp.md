@@ -29,4 +29,4 @@ SportScore MCP connects an AI assistant to the SportScore public sports data API
 
 ## Pricing
 
-Free with attribution. No API key is needed, but the free tier requires a visible "Powered by SportScore" credit wherever the data is shown, and it allows about 1,000 requests a day per IP. Terms: https://sportscore.com/developers/terms/
+Free with attribution. No API key is needed, but the free tier requires a visible "Powered by SportScore" credit wherever the data is shown, and it allows about 10,000 requests a day per IP. Terms: https://sportscore.com/developers/terms/
