@@ -26,3 +26,5 @@ Requires a Tenderline.uk account authenticated over OAuth 2.1. The Open tier exp
 - Setup guide & documentation: <https://tenderline.uk/ai-assistant>
 - Public client & skills repository (MIT): <https://github.com/vividanalyticsuk/tenderline-ai-integrations>
 - Official MCP registry name: `uk.tenderline/supplier-mcp`
+
+License: proprietary hosted service (MIT client/skills repo).

@@ -3,9 +3,9 @@ description: "Hosted, read-only remote MCP server for UK public procurement inte
 source_url: "https://tenderline.uk/ai-assistant"
 category: search
 tags:
-  - uk-procurement
-  - tenders
-  - ocds
+  - government
+  - open-data
+  - uk
   - remote
   - hosted
   - oauth
@@ -41,4 +41,4 @@ markdown: |-
   - Official MCP registry name: `uk.tenderline/supplier-mcp`
 
   License: proprietary hosted service (MIT client/skills repo).
-updated_at: "2026-12-24 12:45"
+updated_at: "2026-12-25 08:09"
