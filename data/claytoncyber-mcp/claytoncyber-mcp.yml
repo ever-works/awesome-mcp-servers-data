@@ -4,7 +4,7 @@ source_url: "https://github.com/claytoncybersecurity/claytoncyber-mcp"
 category: security-attestation-mcp-servers
 tags:
   - security
-  - devsecops
+  - devops
   - osint
   - remote
   - hosted
@@ -24,7 +24,7 @@ markdown: |-
 
   ## Pricing
 
-  All public diagnostic, auditing, and OSINT tools on `/mcp`, `/mcp/secops`, `/mcp/devsecops`, `/mcp/osint`, and `/mcp/privacy` are free to call without an account. Optional human-delivered services and x402 endpoints are separate and never auto-charged.
+  All public diagnostic, auditing, and OSINT tools on `/mcp`, `/mcp/secops`, `/mcp/devsecops`, `/mcp/osint`, and `/mcp/privacy` are free to call without an account. The full endpoint (`/mcp`) also has tools that list the company's services and prices and can send it a request for paid work; those services are separate.
 
   ## Connection
 
@@ -39,3 +39,4 @@ markdown: |-
   - Documentation & Client Configs: <https://github.com/claytoncybersecurity/claytoncyber-mcp>
   - Official MCP Registry: `io.github.claytoncybersecurity/claytoncyber-mcp`
   - Server Card: <https://claytoncyber.com/.well-known/mcp/server-card.json>
+updated_at: "2026-12-25 08:09"

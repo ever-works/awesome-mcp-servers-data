@@ -11,7 +11,7 @@ Hosted Streamable HTTP MCP server by Clayton Cybersecurity LLC (Miami, FL) provi
 
 ## Pricing
 
-All public diagnostic, auditing, and OSINT tools on `/mcp`, `/mcp/secops`, `/mcp/devsecops`, `/mcp/osint`, and `/mcp/privacy` are free to call without an account. Optional human-delivered services and x402 endpoints are separate and never auto-charged.
+All public diagnostic, auditing, and OSINT tools on `/mcp`, `/mcp/secops`, `/mcp/devsecops`, `/mcp/osint`, and `/mcp/privacy` are free to call without an account. The full endpoint (`/mcp`) also has tools that list the company's services and prices and can send it a request for paid work; those services are separate.
 
 ## Connection
 
