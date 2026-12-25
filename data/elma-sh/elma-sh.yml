@@ -1,0 +1,21 @@
+name: Elma
+description: Official hosted MCP server for Elma, an email platform for
+  transactional sending, campaigns and lifecycle workflows. An AI coding agent
+  can set up sending domains, build templates, segments and workflows, register
+  signed webhook endpoints, send test mail and read it back from the delivery
+  log. Test sends never reach real inboxes and campaigns are created as drafts
+  for a person to launch. Remote HTTP endpoint with project API-key auth;
+  proprietary service.
+source_url: https://elma.sh/docs
+category: Communication
+tags:
+  - email
+  - transactional-email
+  - official
+  - remote
+  - hosted
+  - http
+  - api-key
+featured: false
+brand: Elma
+updated_at: 2026-12-25 00:00
