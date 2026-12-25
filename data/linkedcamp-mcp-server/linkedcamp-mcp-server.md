@@ -19,7 +19,11 @@ Official hosted remote MCP server for LinkedCamp, a LinkedIn and email outreach 
 
 ## Pricing
 
-Paid. Needs a LinkedCamp plan with Pro features (Pro or Agency). Plans start at $79/mo: https://www.linkedcamp.com/pricing
+Paid. Plans start at $79 a month (Pro, with a 14-day free trial): https://www.linkedcamp.com/pricing
+
+## Good to know
+
+LinkedCamp is not affiliated with LinkedIn. Its terms make users responsible for following LinkedIn's User Agreement and say that automation is used at their own risk, account bans included.
 
 ## Setup
 
