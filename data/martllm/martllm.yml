@@ -1,6 +1,6 @@
 name: MartLLM
 description: >-
-  One API key and MCP server for over 600 AI models: make videos, pictures, music, speech and text from any app or agent.
+  Hosted marketplace of paid image, video, music and speech models over MCP: 1,443 models, where a quote call returns the hard maximum cost of the next request and a generation runs inside that ceiling.
 source_url: https://martllm.com/
 category: media-processing-mcp-servers
 tags:
@@ -14,7 +14,7 @@ featured: false
 markdown: |-
   # MartLLM
 
-  One API key and MCP server for over 600 AI models: make videos, pictures, music, speech and text from any app or agent.
+  Hosted marketplace of paid image, video, music and speech models over MCP: 1,443 models, where a quote call returns the hard maximum cost of the next request and a generation runs inside that ceiling.
 
   ## Basic Info
 
@@ -29,13 +29,14 @@ markdown: |-
 
   ## Features
 
-  - One key for over 600 AI models: video, pictures, music, speech, 3D and text.
+  - One catalog of 1,443 models: 561 video, 268 image, 271 chat, 75 music, 42 speech, browsable without a key.
   - OpenAI-style API at `https://api.martllm.com/v1`; video jobs start with `POST /v1/video/generations` and are polled for the result.
-  - The reply states the most a job can cost before it runs; a video that fails is not billed.
+  - `quote` returns `cost_usd` and `max_cost_usd`; the ceiling goes back as `max_cost`, so each call is bounded. It bounds each call, not the run total. A video that fails is not billed.
   - The keyless read-only endpoint offers `list_models`, `get_model` and `quote`.
+
 
   ## Setup
 
-  Add `https://api.martllm.com/mcp/connect` to a client and sign in, or add `https://api.martllm.com/mcp` with a MartLLM API key as a Bearer token. Docs: https://martllm.com/docs/mcp. Setup configs, MCP config and the Claude Code installer: https://github.com/al-global-tech/martllm. Agent skill file: https://martllm.com/SKILL.md.
+  Prepaid credits, no free tier: browsing and quoting are free, generation is paid. Add `https://api.martllm.com/mcp/connect` to a client and sign in, or add `https://api.martllm.com/mcp` with a MartLLM API key as a Bearer token. Docs: https://martllm.com/docs/mcp. Setup configs, MCP config and the Claude Code installer: https://github.com/al-global-tech/martllm. Agent skill file: https://martllm.com/SKILL.md.
 brand: MartLLM
-updated_at: 2026-12-11 00:00
+updated_at: 2026-12-25 05:25
