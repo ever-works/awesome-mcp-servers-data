@@ -1,0 +1,11 @@
+name: "Apidly MCP Server"
+description: "MCP server for Apidly Cloud: list plans and templates, price a launch, and inspect or manage GPU servers, logs, usage and balance. Read-only unless --allow-writes is set."
+source_url: "https://github.com/apidly-ltd/apidly-mcp"
+category: "Cloud & DevOps MCP Servers"
+tags:
+  - "Cloud"
+  - "GPU"
+  - "DevOps"
+featured: false
+markdown: "## Overview\n\nMCP server (stdio) for Apidly Cloud. An AI assistant can list plans and templates, price a launch, and list and inspect GPU servers, logs, usage, balance and invoices. With `--allow-writes` it can also launch, start, stop and destroy servers. Read-only by default.\n\n## Features\n\n- Plans, templates and launch pricing\n- Servers, logs, usage, balance, invoices\n- Optional write mode: launch, start, stop, restart, destroy\n\n## Links\n\n- Source: <https://github.com/apidly-ltd/apidly-mcp>\n- Docs: <https://apidly.com/docs/mcp>\n- Website: <https://apidly.com>\n"
+updated_at: "2026-12-26 12:00"
