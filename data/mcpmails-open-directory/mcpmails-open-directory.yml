@@ -1,0 +1,20 @@
+name: MCPMails Open Directory
+description: Free, zero-paywall directory of 470+ MCP servers, Agent Skills (SKILL.md),
+  plugins, and HTTP x402 APIs (>85% independent community submissions) with JSON/RSS/llms.txt
+  feeds, an open-source GitHub mirror (FlicLabs/awesome-mcp-and-skills), and a zero-auth
+  Streamable HTTP MCP endpoint at https://mcpmails.com/mcp/directory.
+source_url: https://mcpmails.com/directory
+featured: false
+brand: MCPMails
+brand_logo_url: https://mcpmails.com/logo-mark.svg
+category: mcp-server-directories-lists
+tags:
+  - directory
+  - curated-list
+  - mcp
+  - agent-skills
+  - x402
+  - aggregator
+  - remote
+  - zero-auth
+updated_at: 2026-12-26 18:00
