@@ -1,0 +1,16 @@
+name: AgentOS
+description: AgentOS turns your email, Slack, docs and calls into one AI
+  knowledge base. Ask it from ChatGPT, Claude and Cursor; every answer cites its
+  source.
+source_url: https://tryagentos.net/api/mcp
+category:
+  - knowledge-management-memory
+tags:
+  - memory
+  - knowledge-graph
+collections: []
+featured: false
+updated_at: 2026-12-26 21:15
+status: pending
+submitted_by: 899b7df5-e213-4c6f-b896-8370e3bd5e81
+submitted_at: 2026-12-26 21:15
