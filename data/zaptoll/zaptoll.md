@@ -7,7 +7,7 @@ Hosted MCP server with 30 pay-per-call data tools for AI assistants, out of a la
 - **Name:** ZapToll
 - **Category:** Finance Market Data MCP Servers
 - **Website:** https://zaptoll.com/
-- **Repository:** https://github.com/agrandrey-sys/zaptoll (MIT)
+- **Documentation:** https://zaptoll.com/docs
 - **Hosted endpoint:** `https://zaptoll.com/mcp` (Streamable HTTP, API key or x402)
 
 ## Features
