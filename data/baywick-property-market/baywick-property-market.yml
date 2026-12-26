@@ -1,5 +1,5 @@
 name: Baywick Property Market
-description: Free hosted MCP server for researching UK homes with recorded sale prices from HM Land Registry.
+description: Free hosted MCP server for researching homes in England and Wales with recorded sale prices from HM Land Registry.
 source_url: https://www.baywick.co.uk/developers/mcp/
 category: data-access-integration-mcp-servers
 tags:
