@@ -1,13 +1,7 @@
-name: MCPMails Open Directory
-description: Free, zero-paywall directory of 470+ MCP servers, Agent Skills (SKILL.md),
-  plugins, and HTTP x402 APIs (>85% independent community submissions) with JSON/RSS/llms.txt
-  feeds, an open-source GitHub mirror (FlicLabs/awesome-mcp-and-skills), and a zero-auth
-  Streamable HTTP MCP endpoint at https://mcpmails.com/mcp/directory.
-source_url: https://mcpmails.com/directory
-featured: false
-brand: MCPMails
-brand_logo_url: https://mcpmails.com/logo-mark.svg
-category: mcp-server-directories-lists
+name: "MCPMails Open Directory"
+description: "Free directory of MCP servers, Agent Skills, plugins and x402 APIs, with JSON and RSS feeds, a GitHub mirror and an MCP endpoint that needs no sign-in. It held 477 listings on 27 December 2026."
+source_url: "https://mcpmails.com/directory"
+category: "mcp-server-directories-lists"
 tags:
   - directory
   - curated-list
@@ -16,5 +10,28 @@ tags:
   - x402
   - aggregator
   - remote
-  - zero-auth
-updated_at: 2026-12-26 18:00
+  - no-auth
+featured: false
+brand: MCPMails
+brand_logo_url: https://mcpmails.com/logo-mark.svg
+markdown: |-
+  # MCPMails Open Directory
+
+  Free directory of MCP servers, Agent Skills (`SKILL.md`), plugins and HTTP x402 APIs, run by the makers of MCPMails. On 27 December 2026 it held 477 listings: 249 MCP servers, 190 Agent Skills, 34 x402 APIs and 4 plugins. About 60 of them come from the makers' own projects, and about 170 from one outside company, RadarBG.
+
+  ## Basic Info
+
+  - **Website:** https://mcpmails.com/directory
+  - **MCP endpoint:** `https://mcpmails.com/mcp/directory` (Streamable HTTP, no sign-in)
+  - **GitHub mirror:** https://github.com/FlicLabs/awesome-mcp-and-skills
+
+  ## Features
+
+  - Search, read and submit listings from the site or over MCP with `directory_search`, `directory_get_entry`, `directory_submit` and `directory_verify_badge`.
+  - Machine-readable copies as JSON (`/directory/feed.json`), RSS (`/directory/feed.xml`) and `/directory/llms.txt`.
+  - Owners can confirm a listing with a badge on their site or repository, or with a meta tag.
+
+  ## Pricing
+
+  Free to browse, search and submit.
+updated_at: "2026-12-27 08:16"
