@@ -1,0 +1,16 @@
+name: FinMath
+description: Deterministic VAT/GST/sales-tax math, ISO IBAN/SWIFT/LEI validator
+  & global business-days calendar via Remote MCP & x402 (Base & Solana USDC).
+source_url: https://finmath.pulauberapi.workers.dev
+category:
+  - business-commerce-mcp-servers
+tags:
+  - reference
+  - utilities
+  - datetime
+collections: []
+featured: false
+updated_at: 2026-12-27 03:50
+status: pending
+submitted_by: 5dd75edb-1ca0-4768-9f0b-9c95e6963f4f
+submitted_at: 2026-12-27 03:50
