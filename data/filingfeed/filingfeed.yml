@@ -1,0 +1,16 @@
+name: FilingFeed
+description: Normalized SEC EDGAR filings (10-K/10-Q/8-K/Form 4), US-GAAP XBRL
+  financials & US Federal Register search via Remote MCP & x402 (Base & Solana
+  USDC).
+source_url: https://filingfeed.pulauberapi.workers.dev
+category:
+  - finance-market-data-mcp-servers
+tags:
+  - reference
+  - content-extraction
+collections: []
+featured: false
+updated_at: 2026-12-27 03:47
+status: pending
+submitted_by: 5dd75edb-1ca0-4768-9f0b-9c95e6963f4f
+submitted_at: 2026-12-27 03:47
