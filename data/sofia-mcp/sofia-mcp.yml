@@ -1,0 +1,12 @@
+name: Sofia MCP
+description: Official hosted MCP server for drafting, scheduling and publishing social posts, reusing media and reading statistics for selected business locations. Uses Streamable HTTP and OAuth 2.1. YouTube is excluded.
+source_url: https://docs.sofia-post.com/en/developers/mcp
+category: Social Media
+tags:
+  - social-media
+  - scheduling
+  - remote
+  - oauth2
+featured: false
+brand: Sofia
+updated_at: "2026-12-26 11:16"
