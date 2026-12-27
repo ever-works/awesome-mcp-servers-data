@@ -1,0 +1,15 @@
+name: PkgShield
+description: Pre-install npm & PyPI supply-chain CVE, Google OSV malware,
+  typosquatting & license auditor via Remote MCP & x402 (Base & Solana USDC).
+source_url: https://pkgshield.pulauberapi.workers.dev
+category:
+  - security-attestation-mcp-servers
+tags:
+  - security
+  - code-analysis
+collections: []
+featured: false
+updated_at: 2026-12-27 03:48
+status: pending
+submitted_by: 5dd75edb-1ca0-4768-9f0b-9c95e6963f4f
+submitted_at: 2026-12-27 03:48
