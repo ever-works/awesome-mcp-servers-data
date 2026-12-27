@@ -1,0 +1,14 @@
+name: AgentGuard + AgentPulse
+description: Hybrid ML + rules MCP tool-poisoning scanner, x402 payment auditor,
+  URL sanitizer & live 450+ endpoint AgentPulse x402 radar (Base & Solana USDC).
+source_url: https://agentguard.pulauberapi.workers.dev
+category:
+  - security-attestation-mcp-servers
+tags:
+  - security
+collections: []
+featured: false
+updated_at: 2026-12-27 03:42
+status: pending
+submitted_by: 5dd75edb-1ca0-4768-9f0b-9c95e6963f4f
+submitted_at: 2026-12-27 03:42
