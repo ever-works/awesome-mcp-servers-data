@@ -1,0 +1,17 @@
+name: OddsSocket
+description: Hosted MCP server for sports odds from 764 bookmakers in 54
+  countries. Lists bookmakers, sports and events, reads current markets and
+  decimal odds, compares odds across bookmakers and looks for arbitrage. 8
+  read-only tools. Streamable HTTP with an OddsSocket API key.
+source_url: https://github.com/oddssocket/oddssocket-examples
+category: sports-entertainment
+tags:
+  - sports
+  - betting
+  - sports-data
+  - real-time
+  - remote
+  - hosted
+  - api
+featured: false
+updated_at: 2026-12-26 00:00
