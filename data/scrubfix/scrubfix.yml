@@ -1,0 +1,15 @@
+name: ScrubFix
+description: Deterministic PII & secret redactor, malformed LLM JSON repair &
+  RFC-4180 CSV normalizer via Remote MCP & x402 (Base & Solana USDC).
+source_url: https://scrubfix.pulauberapi.workers.dev
+category:
+  - data-processing-mcp-servers
+tags:
+  - security
+  - file-operations
+collections: []
+featured: false
+updated_at: 2026-12-27 03:49
+status: pending
+submitted_by: 5dd75edb-1ca0-4768-9f0b-9c95e6963f4f
+submitted_at: 2026-12-27 03:49
