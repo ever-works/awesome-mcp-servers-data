@@ -1,0 +1,14 @@
+name: AgentProof
+description: Ed25519 cryptographic web attestation, A2A JSON notary & signed URL
+  diff oracle for AI agents (Base & Solana USDC).
+source_url: https://agentproof.pulauberapi.workers.dev
+category:
+  - security-attestation-mcp-servers
+tags:
+  - security
+collections: []
+featured: false
+updated_at: 2026-12-27 03:44
+status: pending
+submitted_by: 5dd75edb-1ca0-4768-9f0b-9c95e6963f4f
+submitted_at: 2026-12-27 03:44
