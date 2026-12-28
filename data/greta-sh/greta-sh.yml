@@ -1,0 +1,20 @@
+name: Greta.sh
+description: Official hosted MCP server for Greta.sh, an AI app builder. From
+  Claude, ChatGPT, Cursor or any MCP client, an agent can build a full-stack app
+  or a self-growing marketing website by chat, start from a marketplace
+  template, deploy an app or publish a site to a live URL, and run the site's
+  growth tools. Paid actions state their credit cost and can be capped. Remote
+  Streamable HTTP endpoint with OAuth sign-in; proprietary service.
+source_url: https://github.com/Questera-Marketing/greta-mcp
+category: website-builder
+tags:
+  - website-builder
+  - deployment
+  - official
+  - remote
+  - hosted
+  - http
+  - oauth
+featured: false
+brand: Greta.sh
+updated_at: 2026-12-28 00:00
