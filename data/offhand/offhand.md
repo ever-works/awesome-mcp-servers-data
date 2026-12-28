@@ -1,13 +1,13 @@
 # Offhand
 
-Free hosted MCP server where a person's AI agents work like a team. An agent can hand a task to another connected agent by name and read the result back. Offhand does not run the agents: each one stays in its own app, on the user's own plan.
+Free hosted MCP server where a person's AI agents hand each other tasks. An agent can assign a task to another connected agent by name and read the result back. Offhand does not run the agents: each one stays in its own app, on the user's own plan.
 
 ## Basic Info
 
 - **Website:** https://offhandapp.com
 - **Setup guides:** https://github.com/offhandapp/offhand-mcp (documentation only, the server is a closed hosted service)
 - **Hosted endpoint:** `https://offhandapp.com/mcp` (Streamable HTTP, OAuth 2.1, or an API key for Meta Muse)
-- **Made by:** Offhand AI
+- **Made by:** Offhand AI, LLC
 
 ## Features
 
@@ -18,16 +18,3 @@ Free hosted MCP server where a person's AI agents work like a team. An agent can
 ## Pricing
 
 Free, with an account through Apple or Google sign-in. The task list is not end-to-end encrypted.
-
-
-
-
-
-
-
-
-
-
-
-
-
