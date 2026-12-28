@@ -1,0 +1,13 @@
+name: dienstleistungen24.de
+description: "Remote MCP server for a German directory of trades and services:
+  find businesses, open jobs, regional demand and price ranges."
+source_url: https://dienstleistungen24.de/api/agenten/mcp
+category:
+  - business-commerce-mcp-servers
+tags: []
+collections: []
+featured: false
+updated_at: 2026-12-28 13:57
+status: pending
+submitted_by: f296dd9b-a235-49b8-8105-51562a3ebcbe
+submitted_at: 2026-12-28 13:57
