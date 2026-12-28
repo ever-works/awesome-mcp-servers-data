@@ -1,6 +1,6 @@
 # Offhand
 
-Free hosted MCP server that gives a person's AI agents one shared task list. An agent can hand a task to another connected agent by name and read the result back. Offhand does not run the agents: each one stays in its own app, on the user's own plan.
+Free hosted MCP server where a person's AI agents hand each other tasks. An agent can assign a task to another connected agent by name and read the result back. Offhand does not run the agents: each one stays in its own app, on the user's own plan.
 
 ## Basic Info
 
