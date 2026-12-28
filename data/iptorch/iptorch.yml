@@ -1,5 +1,5 @@
 name: "IPtorch Patent Search"
-description: "Free hosted Streamable HTTP MCP server (no API key) for prior-art search and full-text reading across 7.2M US (1976+) and EP (Dec 1978+) mechanical patent records."
+description: "Free hosted Streamable HTTP MCP server (no API key) for prior-art search and full-text reading across 6.2M US (1976+) and EP (Dec 1978+) mechanical patent records."
 source_url: "https://iptorch.com/free-patent-search-connector"
 category: "data-access-integration-mcp-servers"
 tags:
@@ -12,7 +12,7 @@ featured: false
 markdown: |-
   # IPtorch Patent Search
 
-  Free hosted remote Streamable HTTP MCP server (no API key required) for mechanical patent prior-art search and full-text reading across 7.2M US utility grants (1976+) and European EP publications (Dec 1978+, A1/A2/B1/B2).
+  Free hosted remote Streamable HTTP MCP server (no API key required) for mechanical patent prior-art search and full-text reading across 6.2M US utility grants (1976+) and European EP publications (Dec 1978+, A1/A2/B1/B2).
 
   ## Basic Info
 
