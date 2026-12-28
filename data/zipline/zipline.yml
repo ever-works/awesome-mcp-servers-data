@@ -1,0 +1,15 @@
+name: Zipline
+description: "Remote MCP server: a coding agent lists your GitHub Actions runs
+  on Zipline, reads the logs of failed jobs, runs them again and sees the cost."
+source_url: https://zipline.fast/docs/mcp
+category:
+  - CI/CD
+tags:
+  - infrastructure
+  - development
+collections: []
+featured: false
+updated_at: 2026-12-28 12:06
+status: pending
+submitted_by: d9cf3f38-99dd-4a61-b399-4e0dbb94d1d4
+submitted_at: 2026-12-28 12:06
