@@ -4,7 +4,7 @@ Hosted MCP server that checks European VAT numbers. The `check_vat` tool validat
 
 ## Connection
 
-- Endpoint Streamable HTTP: `https://vatnumberapi.com/mcp`.
+- Streamable HTTP endpoint: `https://vatnumberapi.com/mcp`.
 - Tool: `check_vat`, input a VAT number with its 2-letter country prefix, e.g. `DE811907980`.
 - Free tier: 20 checks per day. Pro: 9 EUR per month for higher volume with an API key.
 
