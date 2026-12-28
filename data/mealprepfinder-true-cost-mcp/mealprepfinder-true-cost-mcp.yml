@@ -1,0 +1,41 @@
+name: "MealPrepFinder True Cost MCP Server"
+description: "Official read-only Cloudflare Edge remote MCP server with 6 tools for all-in US meal delivery True Cost pricing across 54 verified brands, cook-vs-buy math, and 655 services (CC BY 4.0)."
+source_url: "https://mealprepfinder.com/mcp/"
+category: "Business Commerce MCP Servers"
+tags:
+  - "meal-delivery"
+  - "pricing"
+  - "food"
+  - "open-data"
+  - "remote-server"
+markdown: |
+  ## Overview
+
+  MealPrepFinder publishes the US Meal Delivery True Cost Index, covering 655 active food services and meal planning apps plus 54 verified All-in public (D3) brands with shipping and mandatory fees included. Its official remote MCP server gives AI agents 6 read-only tools for real all-in meal cost lookups, local kitchen discovery, and cook-vs-buy break-even math.
+
+  ## Features
+
+  - Query unblended True Cost Index medians across prepared meals, meal kits, and local kitchens (`get_true_cost_index`)
+  - Search and filter 593 food services by diet, delivery type, state/metro, max price, and verified True Cost status (`search_meal_services`)
+  - Inspect per-service pricing, shipping, markup %, and source links (`get_service_details`)
+  - Compare multiple meal delivery services side by side (`compare_meal_services`)
+  - Run cook-vs-buy break-even math using live True Cost medians and user hourly value of time (`calculate_cook_vs_buy`)
+  - Search and compare 62 meal planning apps by free tier, monthly price, and platforms (`compare_meal_planning_apps`)
+
+  ## Connection
+
+  - Endpoint: `https://mealprepfinder.com/mcp`
+  - Transport: Streamable HTTP on Cloudflare Edge (no install)
+  - Authentication: None (public read-only)
+  - MCP Registry: `com.mealprepfinder/true-cost-mcp`
+
+  ## Pricing
+
+  Free and open. Data is licensed under CC BY 4.0 and MCP server code is licensed under MIT.
+
+  ## Links
+
+  - Docs: <https://mealprepfinder.com/mcp/>
+  - True Cost Index: <https://mealprepfinder.com/price-index/true-cost/>
+  - Source repository: <https://github.com/TommyTurboTech/mealprepfinder-open-data>
+updated_at: "2026-12-28 20:55"
