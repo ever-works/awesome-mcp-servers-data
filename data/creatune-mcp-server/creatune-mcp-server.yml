@@ -1,0 +1,13 @@
+name: Creatune MCP Server
+description: MCP server for generating original AI music and instrumental tracks
+  with Creatune
+source_url: https://creatune.ai/docs/mcp
+category:
+  - content-creation-generation-mcp-servers
+tags: []
+collections: []
+featured: false
+updated_at: 2026-12-28 02:10
+status: pending
+submitted_by: 3d71f260-cc28-4dea-a519-eb27c928c6ba
+submitted_at: 2026-12-28 02:10
