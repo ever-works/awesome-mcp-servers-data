@@ -3,9 +3,9 @@ description: "Official read-only remote and stdio MCP server with 7 tools for qu
 source_url: "https://www.runsby.ai/mcp/"
 category: "Data Analysis & Exploration MCP Servers"
 tags:
-  - "ai-businesses"
+  - "business-data"
   - "revenue"
-  - "benchmarks"
+  - "startups"
   - "open-data"
   - "remote-server"
 markdown: |
@@ -37,4 +37,4 @@ markdown: |
   - Docs: <https://www.runsby.ai/mcp/>
   - Source & local stdio server: <https://github.com/TommyTurboTech/runsby-open-data>
   - Autonomy standard: <https://www.runsby.ai/standard/>
-updated_at: "2026-12-28 20:55"
+updated_at: "2026-12-29 08:14"
