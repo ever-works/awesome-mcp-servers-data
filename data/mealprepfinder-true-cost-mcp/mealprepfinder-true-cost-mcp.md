@@ -5,8 +5,8 @@ MealPrepFinder publishes the US Meal Delivery True Cost Index, covering 655 acti
 ## Features
 
 - Query unblended True Cost Index medians across prepared meals, meal kits, and local kitchens (`get_true_cost_index`)
-- Search and filter 593 food services by diet, delivery type, state/metro, max price, and verified True Cost status (`search_meal_services`)
-- Inspect per-service pricing, shipping, markup %, and source links (`get_service_details`)
+- Search and filter 593 food services by keyword, category, diet, location, maximum price, and verified True Cost status (`find_meal_prep`)
+- Look up one service's all-in cost per meal, shipping, markup %, and source link (`get_true_cost`)
 - Compare multiple meal delivery services side by side (`compare_meal_services`)
 - Run cook-vs-buy break-even math using live True Cost medians and user hourly value of time (`calculate_cook_vs_buy`)
 - Search and compare 62 meal planning apps by free tier, monthly price, and platforms (`compare_meal_planning_apps`)

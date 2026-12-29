@@ -3,7 +3,6 @@ description: "Official read-only Cloudflare Edge remote MCP server with 6 tools 
 source_url: "https://mealprepfinder.com/mcp/"
 category: "Business Commerce MCP Servers"
 tags:
-  - "meal-delivery"
   - "pricing"
   - "food"
   - "open-data"
@@ -16,8 +15,8 @@ markdown: |
   ## Features
 
   - Query unblended True Cost Index medians across prepared meals, meal kits, and local kitchens (`get_true_cost_index`)
-  - Search and filter 593 food services by diet, delivery type, state/metro, max price, and verified True Cost status (`search_meal_services`)
-  - Inspect per-service pricing, shipping, markup %, and source links (`get_service_details`)
+  - Search and filter 593 food services by keyword, category, diet, location, maximum price, and verified True Cost status (`find_meal_prep`)
+  - Look up one service's all-in cost per meal, shipping, markup %, and source link (`get_true_cost`)
   - Compare multiple meal delivery services side by side (`compare_meal_services`)
   - Run cook-vs-buy break-even math using live True Cost medians and user hourly value of time (`calculate_cook_vs_buy`)
   - Search and compare 62 meal planning apps by free tier, monthly price, and platforms (`compare_meal_planning_apps`)
@@ -38,4 +37,4 @@ markdown: |
   - Docs: <https://mealprepfinder.com/mcp/>
   - True Cost Index: <https://mealprepfinder.com/price-index/true-cost/>
   - Source repository: <https://github.com/TommyTurboTech/mealprepfinder-open-data>
-updated_at: "2026-12-28 20:55"
+updated_at: "2026-12-29 08:14"
