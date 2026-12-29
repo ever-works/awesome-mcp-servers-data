@@ -20,4 +20,4 @@ Hosted remote MCP server by All AI LLC: invoice and PDF tools, calculators, conv
 
 ## Setup
 
-Remote MCP over Streamable HTTP at `https://allai-api.allaihq.workers.dev/mcp`, no install. Free trial of 3 calls a day per network; after that, one-time prepaid credits or USDC per call (x402), no subscription. Terms: https://allai-api.allaihq.workers.dev/terms
+Remote MCP over Streamable HTTP at `https://allai-api.allaihq.workers.dev/mcp`, no install. Free trial of 3 calls a day per network; after that, one-time prepaid credits or USDC per call (x402); optional monthly screening plans are also available. Terms: https://allai-api.allaihq.workers.dev/terms
