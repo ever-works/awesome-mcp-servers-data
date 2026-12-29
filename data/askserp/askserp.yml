@@ -28,9 +28,7 @@ markdown: |-
 
   - **Endpoint:** `https://mcp.askserp.com/mcp`
   - **Transport:** Streamable HTTP (remote, nothing to install)
-  - **Authentication:** OAuth, sign in with Google
-  - **Pricing:** 15 free lookups in total, then a one-time payment. Closed source
+  - **Authentication:** OAuth with an AskSERP account; Google and Bing are connected from its dashboard
+  - **Pricing:** 15 free lookups in total, then $59 once. Closed source
   - **Documentation:** https://askserp.com/docs
-
-  Disclosure: submitted by the maker.
-updated_at: 2026-12-29 03:10
+updated_at: "2026-12-29 08:14"

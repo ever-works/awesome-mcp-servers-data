@@ -14,8 +14,6 @@ AskSERP lets an MCP client read Google Search Console (clicks, impressions, posi
 
 - **Endpoint:** `https://mcp.askserp.com/mcp`
 - **Transport:** Streamable HTTP (remote, nothing to install)
-- **Authentication:** OAuth, sign in with Google
-- **Pricing:** 15 free lookups in total, then a one-time payment. Closed source
+- **Authentication:** OAuth with an AskSERP account; Google and Bing are connected from its dashboard
+- **Pricing:** 15 free lookups in total, then $59 once. Closed source
 - **Documentation:** https://askserp.com/docs
-
-Disclosure: submitted by the maker.
