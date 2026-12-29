@@ -16,6 +16,7 @@ Gives an AI agent a real Android phone (iPhone opt-in) with 66 MCP tools, a skil
 - 66 MCP tools for reading the screen, tapping, typing and managing apps.
 - Skill Hub with 117 skills for 113 apps that replay recorded routes without calling an LLM.
 - Human-in-the-loop steps, for example a person solves a captcha and the agent carries on.
+- Ghost 2.0 scored highest of four harnesses on MobileWorld on one model ([benchmark](https://ghostinthedroid.com/blog/ghost-2-0/)).
 
 ## Setup
 
