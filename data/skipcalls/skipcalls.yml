@@ -3,7 +3,7 @@ description: "Hosted MCP server for managing an AI phone receptionist for small 
 source_url: "https://skipcalls.com/for-agents"
 category: "communication-mcp-servers"
 tags:
-  - phone
+  - telephony
   - customer-support
   - communication
   - remote
@@ -34,4 +34,4 @@ markdown: |-
   ## Pricing
 
   Requires a SkipCalls account on a paid plan. Starter is $29.99/month for up to 200 calls, with a 7-day free trial on monthly billing (card required). PRO is $49.99/month for up to 350 calls. Business is $129/month with 1,000 minutes.
-updated_at: "2026-12-28 21:45"
+updated_at: "2026-12-29 08:14"
