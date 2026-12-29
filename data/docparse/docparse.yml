@@ -1,0 +1,17 @@
+name: DocParse
+description: PDF, DOCX, XLSX & HTML parser to clean Markdown & JSON tables via
+  Remote MCP & x402 v2 (Base & Solana USDC) by DigitalFuture.
+source_url: https://docparse.cloud.run
+category:
+  - data-processing-mcp-servers
+tags:
+  - content-extraction
+  - markdown
+  - file-operations
+  - spreadsheet
+collections: []
+featured: false
+updated_at: 2026-12-29 05:53
+status: pending
+submitted_by: 5dd75edb-1ca0-4768-9f0b-9c95e6963f4f
+submitted_at: 2026-12-29 05:53
