@@ -1,6 +1,6 @@
 # IPtorch Patent Search
 
-Free hosted remote Streamable HTTP MCP server (no API key required) for mechanical patent prior-art search and full-text reading across 7.2M US utility grants (1976+) and European EP publications (Dec 1978+, A1/A2/B1/B2).
+Free hosted remote Streamable HTTP MCP server (no API key required) for mechanical patent prior-art search and full-text reading across 6.2M US utility grants (1976+) and European EP publications (Dec 1978+, A1/A2/B1/B2).
 
 ## Basic Info
 
