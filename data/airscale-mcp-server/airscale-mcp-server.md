@@ -1,6 +1,6 @@
 # Airscale MCP Server
 
-Remote MCP server for B2B lead generation and enrichment. It lets AI assistants build targeted prospect lists, find verified emails and phone numbers, and enrich leads with Airscale's 30+ data providers and AI research tools.
+Remote MCP server for B2B lead generation and enrichment. It lets AI assistants build targeted prospect lists, find verified emails and phone numbers, and enrich leads with Airscale's 50+ data sources and AI research tools.
 
 ## Connection
 
@@ -11,8 +11,9 @@ Remote MCP server for B2B lead generation and enrichment. It lets AI assistants 
 
 ## Details
 
-- Maker: Airscale (founded in 2024 in Paris, France)
-- Integrations: HubSpot, Attio, Smartlead, lemlist, Instantly, HeyReach
+- Maker: Airscale SAS (France)
+- Sourcing: lists can be built from LinkedIn Sales Navigator searches
+- Integrations: HubSpot, Smartlead, lemlist, Instantly
 
 ## Pricing
 
