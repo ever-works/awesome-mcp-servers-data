@@ -28,8 +28,9 @@ markdown: |-
   - 66 MCP tools for reading the screen, tapping, typing and managing apps.
   - Skill Hub with 117 skills for 113 apps that replay recorded routes without calling an LLM.
   - Human-in-the-loop steps, for example a person solves a captcha and the agent carries on.
+  - In the maker's own benchmark, Ghost 2.0 scored highest of four agents on MobileWorld, all on the same model ([write-up](https://ghostinthedroid.com/blog/ghost-2-0/)).
 
   ## Setup
 
   - Claude Code: `claude mcp add android-agent -- uvx --from ghost-in-the-droid android-agent-mcp`
-updated_at: 2026-11-17 00:00
+updated_at: "2026-12-30 08:15"
