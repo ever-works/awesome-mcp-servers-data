@@ -1,0 +1,15 @@
+name: SanctionsGuard — OFAC, UN, EU & UK Sanctions & Crypto AML
+description: Real-time OFAC, UN, EU & UK sanctions & crypto AML screening with
+  SHA-256 receipts via x402 v2 USDC & Remote MCP.
+source_url: https://sanctionsguard.cloud.run
+category:
+  - security-compliance-mcp-servers
+tags:
+  - security
+  - utilities
+collections: []
+featured: false
+updated_at: 2026-12-30 11:32
+status: pending
+submitted_by: 5dd75edb-1ca0-4768-9f0b-9c95e6963f4f
+submitted_at: 2026-12-30 11:32
