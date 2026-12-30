@@ -8,10 +8,9 @@ category: document-management-mcp-servers
 tags:
   - documents
   - pdf
-  - invoices
+  - invoicing
   - calculators
   - remote
-  - streamable-http
 featured: false
 markdown: |-
   # All AI Data API
@@ -36,7 +35,7 @@ markdown: |-
 
   ## Setup
 
-  Remote MCP over Streamable HTTP at `https://allai-api.allaihq.workers.dev/mcp`, no install. Free trial of 3 calls a day per network; after that, one-time prepaid credits or USDC per call (x402), no subscription. Terms: https://allai-api.allaihq.workers.dev/terms
+  Remote MCP over Streamable HTTP at `https://allai-api.allaihq.workers.dev/mcp`, no install. Free trial of 3 calls a day per network; after that, one-time prepaid credits or USDC per call (x402); optional monthly screening plans are also available. Terms: https://allai-api.allaihq.workers.dev/terms
 brand: All AI LLC
 brand_logo_url: https://allai-api.allaihq.workers.dev/logo.svg
-updated_at: 2026-12-08 00:00
+updated_at: "2026-12-30 08:15"
