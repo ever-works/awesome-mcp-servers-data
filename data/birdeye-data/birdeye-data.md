@@ -1,6 +1,6 @@
 # Birdeye Data
 
-Official hosted MCP server for onchain token, trade, holder and wallet data across Solana and EVM chains. 99 read-only tools.
+Official hosted MCP server for onchain token, trade, holder and wallet data across Solana and EVM chains. The tools are read-only.
 
 ## Basic Info
 

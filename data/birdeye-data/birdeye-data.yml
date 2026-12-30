@@ -1,6 +1,6 @@
 name: Birdeye Data
 description: >-
-  Official hosted MCP server for onchain token, trade, holder and wallet data across Solana and EVM chains. 99 read-only tools.
+  Official hosted MCP server for onchain token, trade, holder and wallet data across Solana and EVM chains. The tools are read-only.
 source_url: https://github.com/birdeye-so/birdeye-data-ai
 category: blockchain-crypto-mcp-servers
 tags:
@@ -14,7 +14,7 @@ featured: false
 markdown: |-
   # Birdeye Data
 
-  Official hosted MCP server for onchain token, trade, holder and wallet data across Solana and EVM chains. 99 read-only tools.
+  Official hosted MCP server for onchain token, trade, holder and wallet data across Solana and EVM chains. The tools are read-only.
 
   ## Basic Info
 
@@ -34,4 +34,4 @@ markdown: |-
   - **Documentation:** https://data.birdeye.so/docs/agents/birdeye-mcp
 
   Disclosure: submitted by the Birdeye team.
-updated_at: "2026-12-30 05:39"
+updated_at: "2026-12-30 08:15"
