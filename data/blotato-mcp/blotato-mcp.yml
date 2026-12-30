@@ -1,0 +1,12 @@
+name: Blotato MCP
+description: Official hosted MCP server for scheduling and publishing posts to 13 social platforms, managing Instagram and Facebook comments, DMs and comment-to-DM automations, generating images and videos, and reading post analytics. Uses Streamable HTTP with OAuth 2.1 or an API key.
+source_url: https://github.com/blotato/blotato-mcp
+category: Social Media
+tags:
+  - social-media
+  - scheduling
+  - marketing
+  - remote
+featured: false
+brand: Blotato
+updated_at: "2026-12-30 00:00"
