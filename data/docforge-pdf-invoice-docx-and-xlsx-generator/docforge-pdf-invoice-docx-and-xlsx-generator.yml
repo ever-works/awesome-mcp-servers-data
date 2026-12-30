@@ -1,0 +1,16 @@
+name: DocForge — PDF, Invoice, DOCX & XLSX Generator
+description: Zero-dependency PDF report, exact-math invoice, Excel .xlsx, and
+  Word .docx generator via x402 v2 (Base & Solana USDC) & Remote MCP.
+source_url: https://docforge.cloud.run
+category:
+  - productivity-business-mcp-servers
+tags:
+  - spreadsheet
+  - file-operations
+  - utilities
+collections: []
+featured: false
+updated_at: 2026-12-30 09:07
+status: pending
+submitted_by: 5dd75edb-1ca0-4768-9f0b-9c95e6963f4f
+submitted_at: 2026-12-30 09:07
