@@ -8,7 +8,7 @@ Hosted keyless MCP server for South Korean listed companies (KOSPI, KOSDAQ, KONE
 - **Category:** Finance Market Data MCP Servers
 - **Source URL:** https://github.com/na77tech-creator/aikstockdata
 - **MCP Endpoint:** `https://mcp.aikstockdata.com/mcp`
-- **Tags:** `finance`, `stocks`, `korea`, `dart`, `market-data`, `remote`, `keyless`
+- **Tags:** `finance`, `stocks`, `korea`, `dart`, `market-data`, `remote`, `free`
 
 AI K-Stock Data lets MCP clients query structured South Korean equity and regulatory disclosure data built from public government feeds (Financial Services Commission settled closes and FSS DART filings).
 

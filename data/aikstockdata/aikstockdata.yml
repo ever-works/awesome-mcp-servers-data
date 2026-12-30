@@ -10,7 +10,7 @@ tags:
   - dart
   - market-data
   - remote
-  - keyless
+  - free
 featured: false
 markdown: |-
   # AI K-Stock Data
@@ -23,7 +23,7 @@ markdown: |-
   - **Category:** Finance Market Data MCP Servers
   - **Source URL:** https://github.com/na77tech-creator/aikstockdata
   - **MCP Endpoint:** `https://mcp.aikstockdata.com/mcp`
-  - **Tags:** `finance`, `stocks`, `korea`, `dart`, `market-data`, `remote`, `keyless`
+  - **Tags:** `finance`, `stocks`, `korea`, `dart`, `market-data`, `remote`, `free`
 
   AI K-Stock Data lets MCP clients query structured South Korean equity and regulatory disclosure data built from public government feeds (Financial Services Commission settled closes and FSS DART filings).
 
@@ -34,4 +34,4 @@ markdown: |-
   - **Documentation:** https://aikstockdata.com/en/mcp
 
   Disclosure: submitted by the maintainer.
-updated_at: 2026-12-30 02:30
+updated_at: "2026-12-30 08:15"
