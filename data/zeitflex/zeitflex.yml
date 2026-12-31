@@ -1,0 +1,15 @@
+name: Zeitflex
+description: "Read-only MCP server for Zeitflex: time tracking, shift planning
+  and leave for small German businesses. Plans, features, help articles."
+source_url: https://zeitflex.de/
+category:
+  - project-management-mcp-servers
+tags:
+  - utilities
+  - reference
+collections: []
+featured: false
+updated_at: 2026-12-31 08:13
+status: pending
+submitted_by: f296dd9b-a235-49b8-8105-51562a3ebcbe
+submitted_at: 2026-12-31 08:13
