@@ -1,19 +1,22 @@
 # NerdKit MCP
 
-Zero-dependency local MCP server for scrubbing Chrome HAR 1.2 secrets, analyzing PostgreSQL EXPLAIN JSON hotspots, sizing local LLM GPU VRAM, and linting strict-mode LLM tool schemas offline.
+Local MCP server with four offline tools: strips secrets from Chrome HAR files, finds hotspots in PostgreSQL EXPLAIN JSON plans, estimates GPU memory for local LLMs, and checks MCP client configuration files.
 
-## Basic Info
+## Tools
 
-- **Name:** NerdKit MCP
-- **Category:** Development Tools MCP Servers
-- **Source URL:** https://github.com/JangYS0/nerdkit-mcp
-- **Tags:** `developer-tools`, `security`, `postgresql`, `har-sanitizer`, `llm-vram`, `stdio`
+- `redact_har_secrets`: removes cookies, authorization headers and tokens from a HAR capture and keeps the timings
+- `analyze_postgres_explain`: reads an `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` plan and flags slow steps
+- `calculate_llm_vram`: estimates GPU memory for a model at several quantization levels
+- `lint_mcp_config`: checks `mcp.json` or `claude_desktop_config.json` for hardcoded secrets, duplicate server names and Windows `npx` problems
 
-NerdKit MCP provides deterministic, zero-network local tools for coding agents so sensitive HAR captures, SQL query plans, and schema definitions never leave the developer workstation.
+## Setup
 
-- **Install:** `npx -y nerdkit-mcp`
-- **Transport:** stdio (local, zero external network calls)
-- **Authentication:** None required (100% local execution)
-- **Pricing:** Free and open-source (MIT)
-- **Status:** Stable
-- **Documentation:** https://global-utils.com/en/mcp-inspector
+- **Install:** clone the repository and point the client at `node server.mjs` (Node.js 18 or later, no dependencies)
+- **Transport:** stdio, with no network calls
+- **Authentication:** none
+- **Pricing:** free and open source (MIT)
+
+## Links
+
+- Repository: https://github.com/JangYS0/nerdkit-mcp
+- Browser version of the tools: https://global-utils.com/en/mcp-inspector
