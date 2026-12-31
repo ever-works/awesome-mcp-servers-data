@@ -1,0 +1,36 @@
+name: NuboTrip Global Travel Dossier MCP
+description: Free read-only remote MCP server and dataset for bilateral visa rules, official digital arrival cards, roaming vs 5G eSIM benchmarks & EU261 flight delay rights.
+source_url: https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp
+category: travel-transportation
+tags:
+  - travel
+  - visa
+  - remote
+  - esim
+featured: false
+markdown: |-
+  # NuboTrip Global Travel Dossier MCP
+
+  Free, zero-auth, read-only remote MCP server and open travel intelligence dataset by NuboTrip (https://nubotrip.com/).
+
+  ## Basic Info
+
+  - **Name:** NuboTrip Global Travel Dossier MCP
+  - **Category:** Travel Transportation
+  - **Source URL:** https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp
+  - **Website:** https://nubotrip.com/
+  - **MCP Endpoint:** `https://nubotrip.com/mcp` (Streamable HTTP / JSON-RPC 2.0)
+  - **Authentication:** None (public read-only, zero API key)
+  - **Tags:** `travel`, `visa`, `remote`, `esim`
+
+  ## Tools
+
+  - `check_visa_entry`: Bilateral visa rules, official digital arrival card portals, max stay & overstay checks across 11 passports x 14 destinations.
+  - `compare_roaming_cost`: Compares major carrier roaming passes vs local 5G eSIM benchmarks.
+  - `get_arrival_survival_kit`: Power plugs, customs red lines, emergency SOS numbers, tax-free shopping & local taxi phrases.
+  - `check_flight_delay_rights`: Statutory compensation eligibility under EU261, UK261, US DOT rules & APAC guidance.
+
+  ## Setup
+
+  - Add `https://nubotrip.com/mcp` as a remote MCP server. No account or API key required.
+updated_at: 2026-12-31 00:00
