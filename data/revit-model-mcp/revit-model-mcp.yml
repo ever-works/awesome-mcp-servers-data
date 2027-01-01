@@ -1,0 +1,13 @@
+name: "Model MCP"
+description: "Open source MCP server and Windows add-in for Autodesk Revit 2022 to 2027. It reads, checks and edits the open model, with one Undo entry per transactional edit and a read-only lock."
+source_url: "https://github.com/sharafutdinovdi/revit-model-mcp"
+category: "Design Tools"
+tags:
+  - "open-source"
+  - "bim"
+  - "revit"
+  - "windows"
+  - "stdio"
+featured: false
+markdown: "## Overview\n\nModel MCP connects AI clients such as Claude, ChatGPT, Codex, Cursor and VS Code to the model open in Autodesk Revit. It has a local MCP server and a Revit add-in.\n\n## Features\n\n- Reads and checks elements, parameters, families, views, sheets and links\n- Edits the open model, with one named Undo entry per transactional edit\n- Read-only lock on the workstation\n- Excel reports, and export to PDF, DWG, IFC, NWC and CSV\n- Saved C# tools that a team can share as tool packs\n\n## Connection\n\n- Transport: stdio, runs locally\n- Command: `uvx revit-model-mcp`\n- The Windows installer also includes the server and the Revit add-in\n\n## Limits\n\n- Needs Windows and Autodesk Revit 2022 to 2027\n- Edits are on by default, so turn on the read-only lock or work on a copy first\n- Release files are not code-signed\n- First released in September 2026\n\n## Pricing\n\nFree and open source (MIT). Autodesk Revit needs its own license.\n\n## Links\n\n- Documentation: <https://sharafutdinovdi.github.io/revit-model-mcp/>\n- Official MCP Registry name: `io.github.sharafutdinovdi/revit-model-mcp`\n- Source: <https://github.com/sharafutdinovdi/revit-model-mcp>"
+updated_at: "2027-01-02 00:00"
