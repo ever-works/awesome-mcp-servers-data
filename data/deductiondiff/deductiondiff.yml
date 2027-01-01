@@ -1,7 +1,7 @@
 name: DeductionDiff
 description: >-
   Hosted MCP server that explains retailer and distributor deduction codes (Walmart, Amazon, Target, Kroger, UNFI, KeHE and 5 more), with the source for each meaning and the dispute window where the source states it.
-source_url: https://deductiondiff.com/mcp-server/?ref=ever-works-awesome-mcp-servers-data
+source_url: https://deductiondiff.com/mcp-server/
 category: finance-fintech
 tags:
   - finance
@@ -20,7 +20,7 @@ markdown: |-
 
   - **Name:** DeductionDiff
   - **Category:** Finance & Fintech
-  - **Source URL:** https://deductiondiff.com/mcp-server/?ref=ever-works-awesome-mcp-servers-data
+  - **Source URL:** https://deductiondiff.com/mcp-server/
   - **MCP Endpoint:** `https://deductiondiff.com/mcp`
   - **Tags:** `finance`, `accounting`, `supply-chain`, `e-commerce`, `remote`, `no-auth`
 

@@ -6,7 +6,7 @@ Hosted MCP server that explains retailer and distributor deduction codes (Walmar
 
 - **Name:** DeductionDiff
 - **Category:** Finance & Fintech
-- **Source URL:** https://deductiondiff.com/mcp-server/?ref=ever-works-awesome-mcp-servers-data
+- **Source URL:** https://deductiondiff.com/mcp-server/
 - **MCP Endpoint:** `https://deductiondiff.com/mcp`
 - **Tags:** `finance`, `accounting`, `supply-chain`, `e-commerce`, `remote`, `no-auth`
 
