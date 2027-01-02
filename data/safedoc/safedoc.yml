@@ -1,0 +1,16 @@
+name: SafeDoc
+description: "Read-only MCP server with public facts on SafeDoc, a German cloud
+  storage with password manager: plans, features, privacy."
+source_url: https://safedoc.de/
+category:
+  - file-management-mcp-servers
+tags:
+  - security
+  - cloud
+  - reference
+collections: []
+featured: false
+updated_at: 2027-01-02 08:13
+status: pending
+submitted_by: f296dd9b-a235-49b8-8105-51562a3ebcbe
+submitted_at: 2027-01-02 08:13
