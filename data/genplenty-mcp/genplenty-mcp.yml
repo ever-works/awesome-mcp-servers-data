@@ -1,0 +1,9 @@
+name: "GenPlenty MCP"
+description: "Hosted MCP server for agents to quote, generate and retrieve images and videos with user approval."
+source_url: "https://genplenty.com/"
+category: "media-processing-mcp-servers"
+tags: ["video-generation", "image-generation", "hosted"]
+featured: false
+markdown: "# GenPlenty MCP\n\nA hosted server for generating images and video from a coding agent. The user can review the cost of a proposed job before it runs.\n\n## Connection\n\n- Endpoint: `https://genplenty.com/api/mcp`\n- Transport: Streamable HTTP\n- Authentication: GenPlenty account via OAuth with PKCE\n- [Setup for Claude Code, Codex and Cursor](https://github.com/CreativeValue/genplenty-mcp)\n\n## Example workflow\n\n1. Use `find_models` to choose a model for a product illustration.\n2. Request a quote with `prepare_generation` and review the credit estimate.\n3. After approval, `submit_generation` starts a paid generation.\n4. Use `get_generation` to check progress and `get_output` to retrieve the result. The generated image can serve as the first frame of a video.\n\n## Pricing\n\nModel lookup and quotes are free. Approved generation jobs spend credits from a [paid plan](https://genplenty.com/pricing).\n\n[Product website](https://genplenty.com/)\n"
+brand: "GenPlenty"
+updated_at: "2027-01-02 10:19"
