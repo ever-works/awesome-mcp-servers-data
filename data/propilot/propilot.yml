@@ -1,0 +1,15 @@
+name: Propilot
+description: Remote Streamable HTTP MCP server for structured public data in
+  Chile and macro indicators across 6 LatAm countries. No API key needed today.
+source_url: https://propilot.ai/en/developers
+category:
+  - data-access-integration-mcp-servers
+tags:
+  - database
+  - reference
+collections: []
+featured: false
+updated_at: 2027-01-02 04:46
+status: pending
+submitted_by: 63d6ffbb-c54c-4e0c-9476-4de139705b58
+submitted_at: 2027-01-02 04:46
