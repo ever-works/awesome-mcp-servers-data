@@ -1,0 +1,13 @@
+name: "iShine B2B Catalog MCP"
+description: "Official MCP server of iShine, a Shenzhen OEM/ODM maker of home-use IPL hair-removal and LED light-therapy devices. Buyers look up product specs, MOQ, order terms, return policy and certifications per model."
+source_url: "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp"
+category: "E Commerce"
+tags:
+  - "b2b"
+  - "manufacturing"
+  - "commerce"
+  - "catalog"
+featured: false
+brand: "iShine"
+markdown: "# iShine B2B Catalog MCP\n\nOfficial MCP server of Shenzhen iShine Technology Co., Ltd., an OEM/ODM maker of home-use IPL hair-removal and LED light-therapy devices. It answers questions from B2B buyers and purchasing agents about this one manufacturer's catalog.\n\n## Features\n\n- Product list and specs, MOQ, order terms and return policy\n- Certification status per model, as stated by the company\n- Guides and requests for factory pricing and custom projects\n- 14 tools; most are read-only, and the `submit_` tools send a request or feedback to the company\n\n## Connection\n\n- Streamable HTTP endpoint: `https://mcp.iplmanufacturer.com/mcp`\n- Catalog lookups need no key. Factory pricing and custom-project submissions need a key issued by iShine.\n\n## Pricing\n\nFree. The source is MIT licensed.\n\n## Links\n\n- Source: <https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp>\n- Company: <https://iplmanufacturer.com>\n"
+updated_at: "2027-01-02 08:30"
