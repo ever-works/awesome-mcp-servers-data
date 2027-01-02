@@ -1,0 +1,13 @@
+name: "NoCodeVista Zero-Ops AI Web Cloud"
+description: "Hosted MCP server of the NoCodeVista website builder. AI agents create a website from a prompt or deploy a static .zip bundle, then manage its forms, leads and webhooks."
+source_url: "https://github.com/bharatsewani1993/nocodevista-mcp-server"
+category: "cloud-devops-mcp-servers"
+tags:
+  - "web-hosting"
+  - "website-builder"
+  - "deployment"
+  - "remote"
+featured: false
+brand: "NoCodeVista"
+markdown: "# NoCodeVista Zero-Ops AI Web Cloud\n\nHosted MCP server of the NoCodeVista website builder. AI agents create a website from a prompt or deploy a static `.zip` bundle, then manage its forms, leads and webhooks.\n\n## Features\n\n- Create a website from a prompt, or deploy a static site as a `.zip` file\n- Automatic HTTPS and CDN, with `llms.txt`, `robots.txt` and a sitemap generated for each site\n- Built-in forms that save leads, with tools to list them and update their status\n- Signed webhooks to services such as Slack, Discord, Zapier and n8n\n- A guest key without sign-up, for a 7-day preview that can be claimed later\n\n## Connection\n\n- Streamable HTTP endpoint: `https://api.nocodevista.com/mcp`, with an API key or OAuth\n- Local stdio bridge: `npx -y @nocodevista/mcp`\n\nThe bridge is open source (MIT); the hosting service is not.\n\n## Pricing\n\nThe free plan gives a `nocodevista.co` address and shows a NoCodeVista badge. Pro costs $99 per website a year and adds a custom domain and badge removal.\n\n## Links\n\n- Website: <https://nocodevista.com/ai-web-cloud>\n- Repository: <https://github.com/bharatsewani1993/nocodevista-mcp-server>\n"
+updated_at: "2027-01-02 09:30"
