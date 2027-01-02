@@ -1,0 +1,14 @@
+name: Tarot MCP Server
+description: MIT-licensed TypeScript MCP server for 78-card Rider-Waite tarot
+  spreads and grounded relationship reflection prompts.
+source_url: https://tarotfortunecards.art/does-he-regret-losing-me-tarot
+category:
+  - reference-implementations-examples
+tags:
+  - utilities
+collections: []
+featured: false
+updated_at: 2027-01-02 04:07
+status: pending
+submitted_by: 1e4cd579-1481-4038-8dbf-179b0af3e7d2
+submitted_at: 2027-01-02 04:07
