@@ -1,7 +1,7 @@
 name: Infron Docs
 description: >-
   Search the Infron API documentation, retrieve pages on inference provider routing and submit documentation feedback through GitBook.
-source_url: https://infron.ai/docs/llms.txt
+source_url: https://infron.ai/docs
 category: documentation
 tags:
   - documentation
